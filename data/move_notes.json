@@ -1,1 +1,613 @@
-{"updated":"2026-11-22","notes":{"NVDA":{"date":"2026-11-22","kind":"drop","cause":{"tr":"20 Kasım'da %14 düşüşle 125,53 dolar: WSJ'ye göre SEC'in sivil soruşturması ve Kaliforniya Başsavcısı'nın celbi, üstüne Fed artışı korkusuyla genel AI satışı (S&P 500 -%3,6, Nasdaq ~-%5). Sebep büyük ölçüde şirkete özgü, ama sektör satışı etkiyi büyüttü.","en":"Down 14% to $125.53 on Nov 20: the WSJ-reported SEC civil probe and California AG subpoena, on top of a broad AI selloff on Fed-hike fears (S&P 500 -3.6%, Nasdaq ~-5%). Largely company-specific, amplified by the sector rout."},"case_for":{"tr":"Q3 geliri 115,8 milyar dolar, 4. çeyrek rehberliği ~130 milyar dolar; zirveden ~%47 düşüş, kâr çarpanını on yılın en düşüğüne indirdi (otomatik haber başlığı). Soruşturmalar para cezasıyla sınırlı kalırsa aşırı tepki olabilir.","en":"Q3 revenue was $115.8B with ~$130B guided; a ~47% drop from the high compressed the earnings multiple to a decade low (per an automatic news headline). If the probes end in limited fines this may be an overreaction."},"case_against":{"tr":"SEC açıklama soruşturması tek kaynaklı ama ciddi; lider boşluğu, Çin ihracat denetimi ve müşterilerin alternatif çiplere kayması riski sürüyor. Geçmişte benzer sert düşüşlerden sonra 3 ayda ortalama toparlanma görülmedi (hist: 1 örnek, 3 ayda -%8,2).","en":"The SEC disclosure probe is single-sourced but serious; the leadership gap, China export scrutiny and customer diversification persist. History shows no 3-month rebound after similar drops (hist: 1 case, -8.2% over 3 months)."},"triggers":{"tr":"Kalıcı CEO atanması; SEC/Kaliforniya açıklamaları; ABD çip ihracat kuralları; şubat'taki 4. çeyrek sonuçları.","en":"A permanent CEO; SEC/California disclosures; US chip-export rules; Q4 results in February."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Tek kaynaklı SEC haberi ve tek örneklik geçmiş veri; yön belirsiz.","en":"A single-sourced SEC report and a one-case history; direction is uncertain."},"sources":[{"title":"InvestmentNews – Embattled Nvidia faces SEC probe","url":"https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054"},{"title":"FX Leaders – Nvidia plunges 14%","url":"https://www.fxleaders.com/news/2026/11/21/nasdaq-100-suffers-worst-week-since-2020-as-nvidia-plunges-14-on-regulatory-probe/"}]},"AVGO":{"date":"2026-11-22","kind":"drop","cause":{"tr":"20 Kasım'da %12,2 düşüşle 304 dolar: NVIDIA'daki hukuki haberlerin tetiklediği genel AI satışı ve Fed korkusu; şirkete özgü yeni bir haber doğrulanamadı. Ayrıca ağustosta Google'ın Marvell ve MediaTek ile çip ortaklığını genişlettiği biliniyor.","en":"Down 12.2% to $304 on Nov 20: broad AI selloff triggered by NVIDIA's legal news and Fed fears; I could not verify any new company-specific news. Separately, Google widened chip partnerships with Marvell and MediaTek in August."},"case_for":{"tr":"18 Kasım'da 354 dolara çıkmıştı; düşüş piyasa kaynaklı. 9 Aralık'taki sonuçlar için beklenti 34,9 milyar dolar gelir; geçmiş benzer düşüşlerden 1 haftada 3/5, 3 ayda ortalama +%12 toparlanma görüldü.","en":"It had reached $354 on Nov 18; the fall is market-driven. Q4 results on Dec 9 are expected at $34.9B revenue; after similar past drops it rose in 3 of 5 cases over a week and averaged +12% over 3 months."},"case_against":{"tr":"Zirveden ~%37 aşağıda; Google'ın tedarikçi çeşitlendirmesi ve ABD'nin Çin'e yönelik çip kuralları gelir riskini artırıyor; Fed artışı büyüme hisselerine baskıyı sürdürebilir. Geçmiş toparlanma örnekleri 5 vaka ile sınırlı.","en":"About 37% below its high; Google's supplier diversification and US chip rules aimed at China raise revenue risk; a Fed hike may keep pressure on growth names. Past rebounds rest on just 5 cases."},"triggers":{"tr":"9 Aralık sonuçları ve 2027 AI gelir rehberliği; Google TPU programı haberleri; Aralık Fed kararı.","en":"Dec 9 results and FY27 AI revenue guidance; Google TPU program news; the December Fed decision."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Düşüşün şirkete özgü nedeni doğrulanamadı; geçmiş örnekler az.","en":"No company-specific cause verified; few historical cases."},"sources":[{"title":"Trefis – What just happened to Broadcom stock","url":"https://www.trefis.com/stock/avgo/articles/623354/what-just-happened-to-broadcom-stock/2026-11-06"},{"title":"Invezz – Broadcom falls on Marvell's Google AI chip deal","url":"https://invezz.com/news/2026/08/19/broadcom-stock-falls-on-marvells-google-ai-chip-deal-whats-worrying-investors/"}]},"LQDT":{"date":"2026-11-22","kind":"drop","cause":{"tr":"19 Kasım'daki yıllık sonuçlar: GMV 404 milyon dolar ile rehberlik olan 450–455 milyon doların çok altında, gelir -%10; FAVÖK ise +%20. Beş günde -%29,4. Şirkete özgü, piyasa düşüşünden bağımsız büyük kısmı.","en":"Fiscal results on Nov 19: GMV of $404M versus guidance of $450–455M and revenue -10%, though EBITDA rose 20%. -29.4% over five days. Mostly company-specific, beyond the market decline."},"case_for":{"tr":"Nakit 225 milyon dolar, borç yok; yıllık FAVÖK +%30 ve hisse başı düzeltilmiş kâr 0,46 dolar. Beklentiler sıfırlandı; geçmişte benzer sert düşüşten sonra toparlanma görüldü (hist: 1 vaka, 3 ayda +%3,9).","en":"$225M cash and no debt; full-year EBITDA +30% and adjusted EPS of $0.46. Expectations have reset; after the one comparable past drop it recovered (hist: 1 case, +3.9% over 3 months)."},"case_against":{"tr":"GMV ıskalaması gelecekteki büyümenin öncü göstergesi; kalıcıysa kazanç tahminleri düşer. Geçmiş örnek tek vaka olduğu için güvenilir bir istatistik değil.","en":"The GMV miss is a leading indicator for growth; if lasting, estimates fall. The single historical case isn't a reliable statistic."},"triggers":{"tr":"2027 GMV/FAVÖK rehberliği; Invaluable'ın katkısı; Q1 GMV büyümesi.","en":"FY27 GMV/EBITDA guidance; Invaluable's contribution; Q1 GMV growth."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Çağrının ayrıntıları okunmadı; GMV düşüşünün nedeni belirsiz.","en":"Call details weren't reviewed; the reason for the GMV shortfall is unclear."},"sources":[{"title":"SEC 8-K – Liquidity Services FY2026 results","url":"https://www.sec.gov/Archives/edgar/data/0001235468/000119312526470517/lqdt-ex99_1.htm"},{"title":"Finviz – LQDT FY2026 results","url":"https://finviz.com/news/425047/liquidity-services-announces-fiscal-year-2026-financial-results"}]},"GC=F":{"date":"2026-11-22","kind":"drop","cause":{"tr":"20 Kasım'da vadeli altın %4,6 düşüp ~3.515 dolara indi (zirveden ~%34 aşağı). Piyasa genelinde (S&P 500 -%3,6) ve Fed'in Aralık'ta faiz artırması beklentisi, güçlü dolar ve reel faiz yükselişiyle uyumlu: altın hisse satışı sırasında da düştü (nakit ihtiyacı).","en":"Gold futures fell 4.6% on Nov 20 to ~$3,515 (about 34% below the high). Consistent with the market-wide selloff (S&P 500 -3.6%), the expected December Fed hike, a firmer dollar and rising real yields: gold also fell during the equity rout (cash needs)."},"case_for":{"tr":"Benzer sert düşüşlerden sonra altın 1 haftada 13 vakanın 10'unda yükseldi (ortalama +%1,9), 1 ayda 12'nin 7'sinde (+%3,1), 3 ayda 11'in 7'sinde (+%2,9). Merkez bankası alımı 2025'i aşıyor.","en":"After similar sharp drops gold rose in 10 of 13 cases over one week (avg +1.9%), 7 of 12 over a month (+3.1%) and 7 of 11 over three months (+2.9%). Central-bank buying is on pace to beat 2025."},"case_against":{"tr":"Dolar Nisan 2025'ten beri en güçlü, 10 yıllık TIPS getirisi Kasım'da ~30 baz puan arttı; WGC bunu 'çifte darbe' olarak adlandırıyor. Fed 50 baz puan artırırsa baskı sürebilir; hist örnekleri kısmen olumlu ama %34'lük bir düşüş içinde güvenilirliği sınırlı.","en":"The dollar is the strongest since April 2025 and 10-year TIPS yields rose ~30 bp in November; the WGC calls it a 'double whammy'. A 50 bp Fed hike could extend the pressure; the historical samples are mostly positive but of limited reliability inside a 34% decline."},"triggers":{"tr":"8–9 Aralık Fed kararı; 10 yıllık TIPS getirisi ve dolar endeksi; ETF akışları.","en":"The Dec 8–9 Fed decision; 10-year TIPS yields and the dollar index; ETF flows."},"signal":"watch","conviction":"medium","conviction_why":{"tr":"Neden (Fed/dolar/reel faiz) birden fazla kaynakla doğrulandı; ama Fed kararı ve zorunlu satışın bitip bitmediği belirsiz.","en":"The cause (Fed/dollar/real yields) is confirmed by multiple sources; the Fed decision and whether forced selling has ended are uncertain."},"sources":[{"title":"World Gold Council – Weekly Markets Monitor","url":"https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-waller-dollar"},{"title":"USAGOLD – Gold slips to $3,842 (Nov 17)","url":"https://www.usagold.com/daily-precious-metals-market-report-november-17-2026/"},{"title":"Kitco – Gold and silver extend rebound, central banks on pace to beat 2025","url":"https://www.kitco.com/news/article/2026-11-09/gold-and-silver-prices-extend-post-election-rebound-central-banks-pace-beat"}]},"INVP.L":{"date":"2026-11-22","kind":"drop","cause":{"tr":"5 günde -%14: 19 Kasım'daki ara dönem sonuçlarında Güney Afrika iş kolu güçlüyken İngiltere iş kolu zayıf kaldı; özsermaye getirisi %13,5 (hedef %13–17) ve JPMorgan analisti yatırım harcamaları yüzünden kısa vadeli operasyonel kaldıracın sınırlı olduğunu söyledi. Piyasa geneli de zayıftı.","en":"-14% over five days: in the Nov 19 interim results the South African business was strong while the UK arm stayed weak; return on equity was 13.5% (target 13–17%) and a JPMorgan analyst noted limited near-term operating leverage because of investment. The broader market was weak too."},"case_for":{"tr":"Grup rehberliği yerinde, ROE hedef aralığında; Shoprite ortaklığı tamamlandı. Geçmiş benzer düşüşlerden sonra 3 ayda 2/2 vaka yükseldi (ort. +%22,9) ama örnek çok küçük.","en":"Group guidance is intact, ROE is within target, and the Shoprite partnership was finalized. After similar past drops it rose in 2 of 2 cases over three months (avg +22.9%) but the sample is tiny."},"case_against":{"tr":"İngiltere iş kolundaki zayıflık ve Güney Afrika/İngiltere ikili listelemesinin yarattığı karışıklık sürüyor; yükselen faiz ortamı bankalar için karışık.","en":"UK weakness and the confusion of the dual UK/South Africa listing persist; a rising-rate backdrop is mixed for banks."},"triggers":{"tr":"İngiltere iş kolunun gelir trendi; sonraki işlem güncellemesi; ROE'nin %14'ün üstüne çıkması.","en":"UK business revenue trend; the next trading update; ROE moving above 14%."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Neden kısmen çıkarım; fiyat hareketinin tam kaynağı doğrulanmadı.","en":"The cause is partly inferred; the exact source of the price move isn't verified."},"sources":[{"title":"EWN – Investec reports strong SA performance, finalises Shoprite partnership","url":"https://www.ewn.co.za/2026/11/19/investec-reports-strong-performance-from-sa-business-finalises-partnership-with-shoprite"},{"title":"Daily Investor – Investec takes a beating in the UK and on the JSE","url":"https://dailyinvestor.com/banking/165853/south-africas-most-exclusive-bank-takes-a-beating-in-the-united-kingdom-and-on-the-jse/"}]},"GPN":{"date":"2026-11-22","kind":"rally","cause":{"tr":"20 Kasım'da +%9,9; otomatik başlıklar bunu GTCR'nin yeniden devralma ilgisine bağlıyor ama birincil kaynakla doğrulayamadım. Doğrulanan: 12 Kasım'da CD&R/GTCR'nin vazgeçtiği bildirilmişti (hisse %12 düşmüştü).","en":"+9.9% on Nov 20; automatic headlines link it to renewed GTCR takeover interest, which I could not verify with a primary source. Confirmed: on Nov 12 CD&R/GTCR were reported to have dropped their pursuit (shares fell 12%)."},"case_for":{"tr":"Gerçek bir özel sermaye ya da stratejik alıcı gelirse prim oluşur; Worldpay entegrasyonu ve geri alımlar kazancı destekler.","en":"A real private-equity or strategic bidder would bring a premium; Worldpay integration and buybacks support earnings."},"case_against":{"tr":"Teklif söylentileri anonim kaynaklara dayanıyor ve finansman zor (~22 milyar dolar net borç). Geçmiş benzer yükselişlerden sonra 1 ayda ortalama -%7,3, 3 ayda -%7,5 (5 vaka) geri verme görüldü.","en":"The bid chatter rests on anonymous sources and financing is hard (~$22B net debt). After similar past rallies it gave back an average of -7.3% over one month and -7.5% over three (5 cases)."},"triggers":{"tr":"Resmi teklif ya da yalanlama; borç refinansman koşulları; Q4 sonuçları (şubat).","en":"A formal offer or denial; debt refinancing terms; Q4 results (February)."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Yükselişin nedeni resmi olarak doğrulanmadı; söylentiye dayalı.","en":"The cause of the rally isn't officially confirmed; it is rumour-based."},"sources":[{"title":"The Paypers – CD&R and GTCR reportedly drop pursuit","url":"https://thepaypers.com/mergers-aquisitions-and-investments/news/cdr-and-gtcr-reportedly-drop-pursuit-of-global-payments"},{"title":"Trefis – What triggered the move in Global Payments stock","url":"https://www.trefis.com/stock/gpn/articles/624902/what-triggered-the-move-in-global-payments-stock/2026-11-13"}]},"GAP":{"date":"2026-11-22","kind":"rally","cause":{"tr":"19 Kasım'daki 3. çeyrek sonuçları: Gap markası satışı %11, karşılaştırılabilir satış %9 arttı (12. üst üste pozitif çeyrek), hisse başı kâr %30'dan fazla yükseldi. Ancak toplam karşılaştırılabilir satış sabit, Athleta -%14 ve yıllık satış görünümü yaklaşık sabite indirildi.","en":"Q3 results on Nov 19: Gap brand sales +11%, comparable sales +9% (12th straight positive quarter) and EPS up over 30%. But overall comparable sales were flat, Athleta fell 14% and the full-year sales outlook was cut to roughly flat."},"case_for":{"tr":"Gap markasındaki ivme güçlü ve kâr artışı sürüyor; ekim zayıflığı havaya bağlı, trend soğuyunca düzelmiş.","en":"Momentum in the Gap brand is strong and profit growth continues; October softness was weather-related and improved as it cooled."},"case_against":{"tr":"Satış rehberliği düşürüldü; Athleta zayıf. Geçmişte benzer yükselişlerden sonra 1 haftada ortalama -%1,9 ve 1 ayda -%3,3 geri verme görüldü (8 vaka, 3'ü yükseldi).","en":"The sales outlook was cut; Athleta is weak. After similar past rallies it gave back an average of -1.9% over a week and -3.3% over a month (8 cases, 3 rose)."},"triggers":{"tr":"Tatil sezonu satışları; Athleta toparlanma işaretleri; ocak'taki yıllık güncelleme.","en":"Holiday-season sales; signs of an Athleta recovery; the January update."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Karışık rehberlik; fiyat tepkisini teyit eden birincil kaynak yok.","en":"Mixed guidance; no primary source confirming the price reaction."},"sources":[{"title":"Benzinga – Gap Inc. reports Q3 fiscal 2026 results","url":"https://www.benzinga.com/node/63460082"},{"title":"SEC 8-K – Gap Q3 FY2026 release","url":"https://www.sec.gov/Archives/edgar/data/0000039911/000162828026075088/q32026eprexhibit991.htm"}]},"ENR":{"date":"2026-11-22","kind":"rally","cause":{"tr":"17 Kasım'daki mali yıl 4. çeyrek sonuçları: düzeltilmiş hisse başı kâr 1,37 dolar (beklenti 1,30) ve daha yüksek marj; hisse 52 haftanın zirvesine çıktı. Ama gelir daralmaya devam ediyor.","en":"Fiscal Q4 results on Nov 17: adjusted EPS of $1.37 (consensus $1.30) and higher margins; the stock hit a 52-week high. But revenue keeps shrinking."},"case_for":{"tr":"Marj odaklı kâr artışı ve 300 milyon dolarlık nakit hedefi; 5 günde +%18, zirvede (zirveden %0).","en":"Margin-led profit growth and a $300M cash target; +18% over five days, at its high (0% from high)."},"case_against":{"tr":"Satışlar küçülüyor ve analist fiyat hedefleri (~21,50 dolar) fiyatın altında; geçmiş benzer yükselişlerde 1 ayda +%4,9 ama yalnızca 4 vaka (3 ayda -%1,6).","en":"Sales are shrinking and the analyst target (~$21.50) sits below the price; after similar past rallies it averaged +4.9% in a month but only 4 cases (-1.6% over 3 months)."},"triggers":{"tr":"Sonraki çeyrek gelir trendi; marj sürdürülebilirliği; nakit akışı hedefine ilerleme.","en":"Next-quarter revenue trend; margin sustainability; progress toward the cash target."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Kâr sürprizi doğrulandı ama gelir daralması ve analist hedefleri temkin gerektiriyor.","en":"The earnings beat is confirmed but shrinking revenue and analyst targets argue for caution."},"sources":[{"title":"Finviz – Energizer shares rise 3.9% after Q4 beat","url":"https://finviz.com/news/424146/energizer-holdings-shares-rise-39-after-fourth-quarter-earnings-beat-and-higher-profit-margins"},{"title":"Finviz – Energizer's margin-driven beat vs. shrinking top line","url":"https://finviz.com/news/424201/energizers-margin-driven-beat-and-300-million-cash-target-collide-with-a-top-line-that-keeps-shrinking"}]},"AVIO.MI":{"date":"2026-11-22","kind":"rally","cause":{"tr":"11 Kasım'daki 9 aylık sonuçlar: gelir 409,7 milyon euro (+%16,7), backlog 1,993 milyar euro; Vega C üretim hızlanması, Ariane 6 motor teslimatları ve savunma işi büyümeyi sürükledi. 5 günde +%18; sonuçlara ek bir tetikleyici doğrulanamadı.","en":"Nine-month results on Nov 11: revenue €409.7M (+16.7%), backlog €1.993B; faster Vega C production, Ariane 6 engine deliveries and defence work drove growth. +18% over five days; no additional trigger verified."},"case_for":{"tr":"Backlog yıllık gelirin birkaç katı, ESA'dan 2026–27'de 600 milyon euro üzerinde yeni sipariş bekleniyor ve geçmiş benzer yükselişlerden sonra 3 ayda ortalama +%8,3 (16 vaka, 8'i yükseldi).","en":"Backlog is several times annual revenue, over €600M of new ESA orders are expected in 2026–27, and after similar past rallies it averaged +8.3% over three months (16 cases, 8 rose)."},"case_against":{"tr":"Düzeltilmiş FAVÖK yalnızca 18,6 milyon euro; hisse son bir ayda %30 yükselip değerlemeyi gerginleştirdi, geçmişte 1 ayda ortalama -%1,4 geri verme görüldü.","en":"Adjusted EBITDA was only €18.6M; the stock rose ~30% in a month stretching valuation, and historically it gave back an average of -1.4% over a month."},"triggers":{"tr":"ESA sipariş duyuruları; Vega C fırlatma takvimi; marj gelişimi.","en":"ESA order announcements; the Vega C launch schedule; margin development."},"signal":"watch","conviction":"low","conviction_why":{"tr":"Büyüme verisi doğrulandı ama son hareketin tetikleyicisi bilinmiyor.","en":"Growth data is confirmed but the trigger of the latest move is unknown."},"sources":[{"title":"New Space Economy – Avio nine-month 2026 results","url":"https://newspaceeconomy.ca/2026/11/12/avio-nine-month-2026-results-launcher-production/"},{"title":"Newswire – Over €600M of new orders expected for Avio in 2026–27","url":"https://www.newswire.com/news/record-high-subscriptions-at-esa-ministerial-council-over-600m-of-new-22688475"}]}}}
+{
+ "updated": "2026-11-29",
+ "notes": {
+  "NVDA": {
+   "date": "2026-11-22",
+   "kind": "drop",
+   "cause": {
+    "tr": "20 Kasım'da %14 düşüşle 125,53 dolar: WSJ'ye göre SEC'in sivil soruşturması ve Kaliforniya Başsavcısı'nın celbi, üstüne Fed artışı korkusuyla genel AI satışı (S&P 500 -%3,6, Nasdaq ~-%5). Sebep büyük ölçüde şirkete özgü, ama sektör satışı etkiyi büyüttü.",
+    "en": "Down 14% to $125.53 on Nov 20: the WSJ-reported SEC civil probe and California AG subpoena, on top of a broad AI selloff on Fed-hike fears (S&P 500 -3.6%, Nasdaq ~-5%). Largely company-specific, amplified by the sector rout."
+   },
+   "case_for": {
+    "tr": "Q3 geliri 115,8 milyar dolar, 4. çeyrek rehberliği ~130 milyar dolar; zirveden ~%47 düşüş, kâr çarpanını on yılın en düşüğüne indirdi (otomatik haber başlığı). Soruşturmalar para cezasıyla sınırlı kalırsa aşırı tepki olabilir.",
+    "en": "Q3 revenue was $115.8B with ~$130B guided; a ~47% drop from the high compressed the earnings multiple to a decade low (per an automatic news headline). If the probes end in limited fines this may be an overreaction."
+   },
+   "case_against": {
+    "tr": "SEC açıklama soruşturması tek kaynaklı ama ciddi; lider boşluğu, Çin ihracat denetimi ve müşterilerin alternatif çiplere kayması riski sürüyor. Geçmişte benzer sert düşüşlerden sonra 3 ayda ortalama toparlanma görülmedi (hist: 1 örnek, 3 ayda -%8,2).",
+    "en": "The SEC disclosure probe is single-sourced but serious; the leadership gap, China export scrutiny and customer diversification persist. History shows no 3-month rebound after similar drops (hist: 1 case, -8.2% over 3 months)."
+   },
+   "triggers": {
+    "tr": "Kalıcı CEO atanması; SEC/Kaliforniya açıklamaları; ABD çip ihracat kuralları; şubat'taki 4. çeyrek sonuçları.",
+    "en": "A permanent CEO; SEC/California disclosures; US chip-export rules; Q4 results in February."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Tek kaynaklı SEC haberi ve tek örneklik geçmiş veri; yön belirsiz.",
+    "en": "A single-sourced SEC report and a one-case history; direction is uncertain."
+   },
+   "sources": [
+    {
+     "title": "InvestmentNews – Embattled Nvidia faces SEC probe",
+     "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054"
+    },
+    {
+     "title": "FX Leaders – Nvidia plunges 14%",
+     "url": "https://www.fxleaders.com/news/2026/11/21/nasdaq-100-suffers-worst-week-since-2020-as-nvidia-plunges-14-on-regulatory-probe/"
+    }
+   ]
+  },
+  "AVGO": {
+   "date": "2026-11-22",
+   "kind": "drop",
+   "cause": {
+    "tr": "20 Kasım'da %12,2 düşüşle 304 dolar: NVIDIA'daki hukuki haberlerin tetiklediği genel AI satışı ve Fed korkusu; şirkete özgü yeni bir haber doğrulanamadı. Ayrıca ağustosta Google'ın Marvell ve MediaTek ile çip ortaklığını genişlettiği biliniyor.",
+    "en": "Down 12.2% to $304 on Nov 20: broad AI selloff triggered by NVIDIA's legal news and Fed fears; I could not verify any new company-specific news. Separately, Google widened chip partnerships with Marvell and MediaTek in August."
+   },
+   "case_for": {
+    "tr": "18 Kasım'da 354 dolara çıkmıştı; düşüş piyasa kaynaklı. 9 Aralık'taki sonuçlar için beklenti 34,9 milyar dolar gelir; geçmiş benzer düşüşlerden 1 haftada 3/5, 3 ayda ortalama +%12 toparlanma görüldü.",
+    "en": "It had reached $354 on Nov 18; the fall is market-driven. Q4 results on Dec 9 are expected at $34.9B revenue; after similar past drops it rose in 3 of 5 cases over a week and averaged +12% over 3 months."
+   },
+   "case_against": {
+    "tr": "Zirveden ~%37 aşağıda; Google'ın tedarikçi çeşitlendirmesi ve ABD'nin Çin'e yönelik çip kuralları gelir riskini artırıyor; Fed artışı büyüme hisselerine baskıyı sürdürebilir. Geçmiş toparlanma örnekleri 5 vaka ile sınırlı.",
+    "en": "About 37% below its high; Google's supplier diversification and US chip rules aimed at China raise revenue risk; a Fed hike may keep pressure on growth names. Past rebounds rest on just 5 cases."
+   },
+   "triggers": {
+    "tr": "9 Aralık sonuçları ve 2027 AI gelir rehberliği; Google TPU programı haberleri; Aralık Fed kararı.",
+    "en": "Dec 9 results and FY27 AI revenue guidance; Google TPU program news; the December Fed decision."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Düşüşün şirkete özgü nedeni doğrulanamadı; geçmiş örnekler az.",
+    "en": "No company-specific cause verified; few historical cases."
+   },
+   "sources": [
+    {
+     "title": "Trefis – What just happened to Broadcom stock",
+     "url": "https://www.trefis.com/stock/avgo/articles/623354/what-just-happened-to-broadcom-stock/2026-11-06"
+    },
+    {
+     "title": "Invezz – Broadcom falls on Marvell's Google AI chip deal",
+     "url": "https://invezz.com/news/2026/08/19/broadcom-stock-falls-on-marvells-google-ai-chip-deal-whats-worrying-investors/"
+    }
+   ]
+  },
+  "LQDT": {
+   "date": "2026-11-22",
+   "kind": "drop",
+   "cause": {
+    "tr": "19 Kasım'daki yıllık sonuçlar: GMV 404 milyon dolar ile rehberlik olan 450–455 milyon doların çok altında, gelir -%10; FAVÖK ise +%20. Beş günde -%29,4. Şirkete özgü, piyasa düşüşünden bağımsız büyük kısmı.",
+    "en": "Fiscal results on Nov 19: GMV of $404M versus guidance of $450–455M and revenue -10%, though EBITDA rose 20%. -29.4% over five days. Mostly company-specific, beyond the market decline."
+   },
+   "case_for": {
+    "tr": "Nakit 225 milyon dolar, borç yok; yıllık FAVÖK +%30 ve hisse başı düzeltilmiş kâr 0,46 dolar. Beklentiler sıfırlandı; geçmişte benzer sert düşüşten sonra toparlanma görüldü (hist: 1 vaka, 3 ayda +%3,9).",
+    "en": "$225M cash and no debt; full-year EBITDA +30% and adjusted EPS of $0.46. Expectations have reset; after the one comparable past drop it recovered (hist: 1 case, +3.9% over 3 months)."
+   },
+   "case_against": {
+    "tr": "GMV ıskalaması gelecekteki büyümenin öncü göstergesi; kalıcıysa kazanç tahminleri düşer. Geçmiş örnek tek vaka olduğu için güvenilir bir istatistik değil.",
+    "en": "The GMV miss is a leading indicator for growth; if lasting, estimates fall. The single historical case isn't a reliable statistic."
+   },
+   "triggers": {
+    "tr": "2027 GMV/FAVÖK rehberliği; Invaluable'ın katkısı; Q1 GMV büyümesi.",
+    "en": "FY27 GMV/EBITDA guidance; Invaluable's contribution; Q1 GMV growth."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Çağrının ayrıntıları okunmadı; GMV düşüşünün nedeni belirsiz.",
+    "en": "Call details weren't reviewed; the reason for the GMV shortfall is unclear."
+   },
+   "sources": [
+    {
+     "title": "SEC 8-K – Liquidity Services FY2026 results",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001235468/000119312526470517/lqdt-ex99_1.htm"
+    },
+    {
+     "title": "Finviz – LQDT FY2026 results",
+     "url": "https://finviz.com/news/425047/liquidity-services-announces-fiscal-year-2026-financial-results"
+    }
+   ]
+  },
+  "GC=F": {
+   "date": "2026-11-29",
+   "kind": "rally",
+   "cause": {
+    "tr": "27 Kasım'da altın ~%2-4 toparlandı (spot ~3.650 dolar; hafta dibi ~3.444 dolar). Hafta başındaki satış güçlü ABD verileri ve Fed sıkılaşma beklentisinden kaynaklanmıştı; teknoloji hisselerindeki sakinleşme baskıyı azalttı.",
+    "en": "Gold rebounded ~2-4% on Nov 27 (spot ~$3,650; weekly low ~$3,444). The earlier selloff came from strong US data and Fed tightening bets; calmer tech stocks eased pressure."
+   },
+   "case_for": {
+    "tr": "Merkez bankası alımları 2025'i aşıyor; 29 Ocak zirvesinden ~%31 düşüş bir dip fırsatı olabilir.",
+    "en": "Central-bank buying is on pace to beat 2025; a ~31% drop from the Jan 29 peak may mark a low."
+   },
+   "case_against": {
+    "tr": "Analistler dönüşü teyitli saymıyor; Aralık FOMC'de faiz artışı fiyatlanıyor.",
+    "en": "Analysts don't treat it as a confirmed turn; a December FOMC hike is priced in."
+   },
+   "triggers": {
+    "tr": "8-9 Aralık FOMC ve 10 Aralık TÜFE.",
+    "en": "The Dec 8-9 FOMC and Dec 10 CPI."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Rakamlar kaynaklar arasında farklı; Fed belirleyici.",
+    "en": "Figures differ across sources; the Fed decides."
+   },
+   "sources": [
+    {
+     "title": "Business Standard – Gold, silver extend rebound",
+     "url": "https://www.business-standard.com/amp/markets/commodities/gold-silver-prices-extend-rebound-on-strong-buying-at-lower-levels-126112700373_1.html"
+    },
+    {
+     "title": "Kitco – Gold falls below $3,650 (Nov 19)",
+     "url": "https://www.kitco.com/news/article/2026-11-19/gold-falls-below-3650-silver-tumbles-fed-rate-concerns-pressure-metals"
+    }
+   ]
+  },
+  "INVP.L": {
+   "date": "2026-11-22",
+   "kind": "drop",
+   "cause": {
+    "tr": "5 günde -%14: 19 Kasım'daki ara dönem sonuçlarında Güney Afrika iş kolu güçlüyken İngiltere iş kolu zayıf kaldı; özsermaye getirisi %13,5 (hedef %13–17) ve JPMorgan analisti yatırım harcamaları yüzünden kısa vadeli operasyonel kaldıracın sınırlı olduğunu söyledi. Piyasa geneli de zayıftı.",
+    "en": "-14% over five days: in the Nov 19 interim results the South African business was strong while the UK arm stayed weak; return on equity was 13.5% (target 13–17%) and a JPMorgan analyst noted limited near-term operating leverage because of investment. The broader market was weak too."
+   },
+   "case_for": {
+    "tr": "Grup rehberliği yerinde, ROE hedef aralığında; Shoprite ortaklığı tamamlandı. Geçmiş benzer düşüşlerden sonra 3 ayda 2/2 vaka yükseldi (ort. +%22,9) ama örnek çok küçük.",
+    "en": "Group guidance is intact, ROE is within target, and the Shoprite partnership was finalized. After similar past drops it rose in 2 of 2 cases over three months (avg +22.9%) but the sample is tiny."
+   },
+   "case_against": {
+    "tr": "İngiltere iş kolundaki zayıflık ve Güney Afrika/İngiltere ikili listelemesinin yarattığı karışıklık sürüyor; yükselen faiz ortamı bankalar için karışık.",
+    "en": "UK weakness and the confusion of the dual UK/South Africa listing persist; a rising-rate backdrop is mixed for banks."
+   },
+   "triggers": {
+    "tr": "İngiltere iş kolunun gelir trendi; sonraki işlem güncellemesi; ROE'nin %14'ün üstüne çıkması.",
+    "en": "UK business revenue trend; the next trading update; ROE moving above 14%."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Neden kısmen çıkarım; fiyat hareketinin tam kaynağı doğrulanmadı.",
+    "en": "The cause is partly inferred; the exact source of the price move isn't verified."
+   },
+   "sources": [
+    {
+     "title": "EWN – Investec reports strong SA performance, finalises Shoprite partnership",
+     "url": "https://www.ewn.co.za/2026/11/19/investec-reports-strong-performance-from-sa-business-finalises-partnership-with-shoprite"
+    },
+    {
+     "title": "Daily Investor – Investec takes a beating in the UK and on the JSE",
+     "url": "https://dailyinvestor.com/banking/165853/south-africas-most-exclusive-bank-takes-a-beating-in-the-united-kingdom-and-on-the-jse/"
+    }
+   ]
+  },
+  "GPN": {
+   "date": "2026-11-22",
+   "kind": "rally",
+   "cause": {
+    "tr": "20 Kasım'da +%9,9; otomatik başlıklar bunu GTCR'nin yeniden devralma ilgisine bağlıyor ama birincil kaynakla doğrulayamadım. Doğrulanan: 12 Kasım'da CD&R/GTCR'nin vazgeçtiği bildirilmişti (hisse %12 düşmüştü).",
+    "en": "+9.9% on Nov 20; automatic headlines link it to renewed GTCR takeover interest, which I could not verify with a primary source. Confirmed: on Nov 12 CD&R/GTCR were reported to have dropped their pursuit (shares fell 12%)."
+   },
+   "case_for": {
+    "tr": "Gerçek bir özel sermaye ya da stratejik alıcı gelirse prim oluşur; Worldpay entegrasyonu ve geri alımlar kazancı destekler.",
+    "en": "A real private-equity or strategic bidder would bring a premium; Worldpay integration and buybacks support earnings."
+   },
+   "case_against": {
+    "tr": "Teklif söylentileri anonim kaynaklara dayanıyor ve finansman zor (~22 milyar dolar net borç). Geçmiş benzer yükselişlerden sonra 1 ayda ortalama -%7,3, 3 ayda -%7,5 (5 vaka) geri verme görüldü.",
+    "en": "The bid chatter rests on anonymous sources and financing is hard (~$22B net debt). After similar past rallies it gave back an average of -7.3% over one month and -7.5% over three (5 cases)."
+   },
+   "triggers": {
+    "tr": "Resmi teklif ya da yalanlama; borç refinansman koşulları; Q4 sonuçları (şubat).",
+    "en": "A formal offer or denial; debt refinancing terms; Q4 results (February)."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Yükselişin nedeni resmi olarak doğrulanmadı; söylentiye dayalı.",
+    "en": "The cause of the rally isn't officially confirmed; it is rumour-based."
+   },
+   "sources": [
+    {
+     "title": "The Paypers – CD&R and GTCR reportedly drop pursuit",
+     "url": "https://thepaypers.com/mergers-aquisitions-and-investments/news/cdr-and-gtcr-reportedly-drop-pursuit-of-global-payments"
+    },
+    {
+     "title": "Trefis – What triggered the move in Global Payments stock",
+     "url": "https://www.trefis.com/stock/gpn/articles/624902/what-triggered-the-move-in-global-payments-stock/2026-11-13"
+    }
+   ]
+  },
+  "GAP": {
+   "date": "2026-11-22",
+   "kind": "rally",
+   "cause": {
+    "tr": "19 Kasım'daki 3. çeyrek sonuçları: Gap markası satışı %11, karşılaştırılabilir satış %9 arttı (12. üst üste pozitif çeyrek), hisse başı kâr %30'dan fazla yükseldi. Ancak toplam karşılaştırılabilir satış sabit, Athleta -%14 ve yıllık satış görünümü yaklaşık sabite indirildi.",
+    "en": "Q3 results on Nov 19: Gap brand sales +11%, comparable sales +9% (12th straight positive quarter) and EPS up over 30%. But overall comparable sales were flat, Athleta fell 14% and the full-year sales outlook was cut to roughly flat."
+   },
+   "case_for": {
+    "tr": "Gap markasındaki ivme güçlü ve kâr artışı sürüyor; ekim zayıflığı havaya bağlı, trend soğuyunca düzelmiş.",
+    "en": "Momentum in the Gap brand is strong and profit growth continues; October softness was weather-related and improved as it cooled."
+   },
+   "case_against": {
+    "tr": "Satış rehberliği düşürüldü; Athleta zayıf. Geçmişte benzer yükselişlerden sonra 1 haftada ortalama -%1,9 ve 1 ayda -%3,3 geri verme görüldü (8 vaka, 3'ü yükseldi).",
+    "en": "The sales outlook was cut; Athleta is weak. After similar past rallies it gave back an average of -1.9% over a week and -3.3% over a month (8 cases, 3 rose)."
+   },
+   "triggers": {
+    "tr": "Tatil sezonu satışları; Athleta toparlanma işaretleri; ocak'taki yıllık güncelleme.",
+    "en": "Holiday-season sales; signs of an Athleta recovery; the January update."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Karışık rehberlik; fiyat tepkisini teyit eden birincil kaynak yok.",
+    "en": "Mixed guidance; no primary source confirming the price reaction."
+   },
+   "sources": [
+    {
+     "title": "Benzinga – Gap Inc. reports Q3 fiscal 2026 results",
+     "url": "https://www.benzinga.com/node/63460082"
+    },
+    {
+     "title": "SEC 8-K – Gap Q3 FY2026 release",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000039911/000162828026075088/q32026eprexhibit991.htm"
+    }
+   ]
+  },
+  "ENR": {
+   "date": "2026-11-22",
+   "kind": "rally",
+   "cause": {
+    "tr": "17 Kasım'daki mali yıl 4. çeyrek sonuçları: düzeltilmiş hisse başı kâr 1,37 dolar (beklenti 1,30) ve daha yüksek marj; hisse 52 haftanın zirvesine çıktı. Ama gelir daralmaya devam ediyor.",
+    "en": "Fiscal Q4 results on Nov 17: adjusted EPS of $1.37 (consensus $1.30) and higher margins; the stock hit a 52-week high. But revenue keeps shrinking."
+   },
+   "case_for": {
+    "tr": "Marj odaklı kâr artışı ve 300 milyon dolarlık nakit hedefi; 5 günde +%18, zirvede (zirveden %0).",
+    "en": "Margin-led profit growth and a $300M cash target; +18% over five days, at its high (0% from high)."
+   },
+   "case_against": {
+    "tr": "Satışlar küçülüyor ve analist fiyat hedefleri (~21,50 dolar) fiyatın altında; geçmiş benzer yükselişlerde 1 ayda +%4,9 ama yalnızca 4 vaka (3 ayda -%1,6).",
+    "en": "Sales are shrinking and the analyst target (~$21.50) sits below the price; after similar past rallies it averaged +4.9% in a month but only 4 cases (-1.6% over 3 months)."
+   },
+   "triggers": {
+    "tr": "Sonraki çeyrek gelir trendi; marj sürdürülebilirliği; nakit akışı hedefine ilerleme.",
+    "en": "Next-quarter revenue trend; margin sustainability; progress toward the cash target."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Kâr sürprizi doğrulandı ama gelir daralması ve analist hedefleri temkin gerektiriyor.",
+    "en": "The earnings beat is confirmed but shrinking revenue and analyst targets argue for caution."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Energizer shares rise 3.9% after Q4 beat",
+     "url": "https://finviz.com/news/424146/energizer-holdings-shares-rise-39-after-fourth-quarter-earnings-beat-and-higher-profit-margins"
+    },
+    {
+     "title": "Finviz – Energizer's margin-driven beat vs. shrinking top line",
+     "url": "https://finviz.com/news/424201/energizers-margin-driven-beat-and-300-million-cash-target-collide-with-a-top-line-that-keeps-shrinking"
+    }
+   ]
+  },
+  "AVIO.MI": {
+   "date": "2026-11-22",
+   "kind": "rally",
+   "cause": {
+    "tr": "11 Kasım'daki 9 aylık sonuçlar: gelir 409,7 milyon euro (+%16,7), backlog 1,993 milyar euro; Vega C üretim hızlanması, Ariane 6 motor teslimatları ve savunma işi büyümeyi sürükledi. 5 günde +%18; sonuçlara ek bir tetikleyici doğrulanamadı.",
+    "en": "Nine-month results on Nov 11: revenue €409.7M (+16.7%), backlog €1.993B; faster Vega C production, Ariane 6 engine deliveries and defence work drove growth. +18% over five days; no additional trigger verified."
+   },
+   "case_for": {
+    "tr": "Backlog yıllık gelirin birkaç katı, ESA'dan 2026–27'de 600 milyon euro üzerinde yeni sipariş bekleniyor ve geçmiş benzer yükselişlerden sonra 3 ayda ortalama +%8,3 (16 vaka, 8'i yükseldi).",
+    "en": "Backlog is several times annual revenue, over €600M of new ESA orders are expected in 2026–27, and after similar past rallies it averaged +8.3% over three months (16 cases, 8 rose)."
+   },
+   "case_against": {
+    "tr": "Düzeltilmiş FAVÖK yalnızca 18,6 milyon euro; hisse son bir ayda %30 yükselip değerlemeyi gerginleştirdi, geçmişte 1 ayda ortalama -%1,4 geri verme görüldü.",
+    "en": "Adjusted EBITDA was only €18.6M; the stock rose ~30% in a month stretching valuation, and historically it gave back an average of -1.4% over a month."
+   },
+   "triggers": {
+    "tr": "ESA sipariş duyuruları; Vega C fırlatma takvimi; marj gelişimi.",
+    "en": "ESA order announcements; the Vega C launch schedule; margin development."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Büyüme verisi doğrulandı ama son hareketin tetikleyicisi bilinmiyor.",
+    "en": "Growth data is confirmed but the trigger of the latest move is unknown."
+   },
+   "sources": [
+    {
+     "title": "New Space Economy – Avio nine-month 2026 results",
+     "url": "https://newspaceeconomy.ca/2026/11/12/avio-nine-month-2026-results-launcher-production/"
+    },
+    {
+     "title": "Newswire – Over €600M of new orders expected for Avio in 2026–27",
+     "url": "https://www.newswire.com/news/record-high-subscriptions-at-esa-ministerial-council-over-600m-of-new-22688475"
+    }
+   ]
+  },
+  "VRTX": {
+   "date": "2026-11-29",
+   "kind": "drop",
+   "cause": {
+    "tr": "27 Kasım'da FDA, povetacicept kararını 30 Kasım'dan en geç 28 Şubat 2027'ye erteledi (büyük değişiklik); hisse ~%5-7 düştü. Şirkete özgü, piyasa +%1,6.",
+    "en": "On Nov 27 the FDA pushed the povetacicept decision from Nov 30 to no later than Feb 28, 2027 (major amendment); the stock fell ~5-7%. Company-specific; the market was +1.6%."
+   },
+   "case_for": {
+    "tr": "Gecikme ret değil; RAINIER'da %49,8'lik protein azalması güçlü, Citi 'tezi değiştirmiyor' diyor. Rakip Vera'nın ilacı temiz onaylandı.",
+    "en": "A delay is not a rejection; RAINIER's 49.8% protein reduction is strong and Citi says it is not thesis changing. Rival Vera's drug was approved cleanly."
+   },
+   "case_against": {
+    "tr": "Büyük değişiklik nedeni açıklanmadı; rakipler (Vera, Otsuka) pazar kazanıyor ve 3. çeyrek EPS beklentinin altında kaldı.",
+    "en": "The reason for the major amendment is undisclosed; rivals (Vera, Otsuka) gain market and Q3 EPS missed."
+   },
+   "triggers": {
+    "tr": "İyileştirir: onay veya gecikme nedeninin açıklanması. Kötüleştirir: FDA'dan ek veri talebi veya ret.",
+    "en": "Better: approval or an explanation of the delay. Worse: a new FDA data request or rejection."
+   },
+   "signal": "watch",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Veri güçlü ama gecikme nedeni bilinmiyor.",
+    "en": "Strong data, but the cause of the delay is unknown."
+   },
+   "sources": [
+    {
+     "title": "Benzinga – Vertex stock dips after FDA delays PDUFA to 2027",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63682799/vertex-stock-dips-after-fda-delays-pdufa-to-2027"
+    },
+    {
+     "title": "GuruFocus – Vertex falls as FDA pushes decision to 2027",
+     "url": "https://www.gurufocus.com/news/9228794/vertex-stocks-fall-706-as-fda-pushes-kidney-drug-decision-to-2027"
+    }
+   ]
+  },
+  "CBK.DE": {
+   "date": "2026-11-29",
+   "kind": "drop",
+   "cause": {
+    "tr": "UniCredit'in son düzenleyici onayını alması sonrası devralma primi eriyor: hisse haftada ~%10 (36,35→32,67 euro), DAX'ın en zayıfı. Şirkete özgü (UniCredit kaynaklı), piyasa genel olarak yükseldi.",
+    "en": "The takeover premium is fading after UniCredit's final regulatory approval: the stock fell ~10% in a week (€36.35→€32.67), weakest in the DAX. Company-specific (UniCredit-driven); the broad market rose."
+   },
+   "case_for": {
+    "tr": "Temeller güçlü: 2026 net kâr hedefi ≥3,4 milyar euro, 1,2 milyar euro geri alım tamamlandı. UniCredit nihayetinde tam devralma isteyebilir.",
+    "en": "Fundamentals are solid: 2026 net profit target of at least €3.4B and a €1.2B buyback completed. UniCredit may eventually want full control."
+   },
+   "case_against": {
+    "tr": "Teklife katılım düşük (%17,6) ve ek prim için baskı yok; yorumcular daha yüksek teklif beklentisini sildi. Kurul değişimi bağımsız stratejiyi zayıflatabilir.",
+    "en": "Acceptance was low (17.6%) with no lever for a higher price; commentators dropped hopes of a bump. Board changes could weaken the stand-alone plan."
+   },
+   "triggers": {
+    "tr": "İyileştirir: UniCredit'ten ek teklif/tam birleşme sinyali. Kötüleştirir: kâr hedefinin düşmesi, prim erimesinin sürmesi.",
+    "en": "Better: a higher bid or full-merger signal. Worse: a lower profit target, continued premium decay."
+   },
+   "signal": "bearish",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Prim erimesi net, ama bankanın temelleri sağlam.",
+    "en": "The premium decay is clear, but the bank's fundamentals are sound."
+   },
+   "sources": [
+    {
+     "title": "Finanzen.net – Commerzbank rutscht vor dem UniCredit-Vollzug",
+     "url": "https://www.finanzen.net/nachricht/aktien/m-a-anleger-bleiben-skeptisch-commerzbank-aktie-rutscht-vor-dem-unicredit-vollzug-weiter-ab-16090321"
+    },
+    {
+     "title": "Il Sole 24 Ore – final offer results",
+     "url": "https://en.ilsole24ore.com/art/commerzbanks-takeover-bid-for-unicredit-closes-at-176-per-cent-total-stake-stands-at-476-per-cent-AJygWWC"
+    }
+   ]
+  },
+  "CRWD": {
+   "date": "2026-11-29",
+   "kind": "drop",
+   "cause": {
+    "tr": "Yapay zekâ kaynaklı yazılım satışı: hisse 5 günde ~%11-17 düşüp ~197 dolara indi (52 hafta zirvesinin ~%29 altı). Sektör genelinde; şirkete özgü haber yok.",
+    "en": "An AI-driven software selloff: the stock fell ~11-17% over five days to ~$197 (about 29% below its 52-week high). Sector-wide; no company-specific news."
+   },
+   "case_for": {
+    "tr": "Düşüş haber değil duygudan geliyor; siber güvenlik talebi yapay zekâ ile azalmak yerine artabilir. Zirveden ~%29 düşüş değerlemeyi rahatlatıyor.",
+    "en": "The fall is sentiment, not news; security demand may rise rather than fall with AI, and a ~29% pullback eases valuation."
+   },
+   "case_against": {
+    "tr": "Yazılım hisselerinde yapay zekâ rekabeti korkusu ve yüksek faiz sürüyor; yazılım kredi getirileri ocaktaki ~%9'dan %13'ün üstüne çıkmış (tek kaynak).",
+    "en": "AI-disruption fears and high rates persist; software loan yields reportedly rose from ~9% in January to above 13% (single source)."
+   },
+   "triggers": {
+    "tr": "İyileştirir: bir sonraki bilançoda ARR ve rehberlik. Kötüleştirir: sektörde yeni yapay zekâ ürünleri, faiz artışı.",
+    "en": "Better: ARR and guidance at the next earnings. Worse: new AI products hitting the sector, a rate hike."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Sebep sektör duygusu; şirkete özgü doğrulanmış bir veri yok.",
+    "en": "The cause is sector sentiment; no company-specific verified data."
+   },
+   "sources": [
+    {
+     "title": "JournalArta – CRWD slides to $196.99",
+     "url": "https://journalarta.com/en/2026/11/25/crowdstrike-stock-slides-to-196-99-as-wider-market-falls/"
+    },
+    {
+     "title": "Kalkine – CrowdStrike slides as cybersecurity gets caught in the software selloff",
+     "url": "https://kalkine.com/news/technology/crowdstrike-nasdaqcrwd-slides-as-cybersecurity-gets-caught-in-the-software-selloff"
+    }
+   ]
+  },
+  "INTU": {
+   "date": "2026-11-29",
+   "kind": "drop",
+   "cause": {
+    "tr": "Yapay zekâ rekabet korkusu: hisse 27 Kasım civarında ~271,7 dolara geriledi, yılbaşından bu yana yaklaşık yarı yarıya düştü (kaynaklar farklı). Ağustos'ta temkinli FY27 görünümüyle zaten %12 düşmüştü. Sektör genelinde.",
+    "en": "AI-disruption fears: the stock slid to ~$271.7 around Nov 27 and is down nearly half in 2026 (sources differ). It already fell 12% in August on a cautious FY27 outlook. Sector-wide."
+   },
+   "case_for": {
+    "tr": "Değerleme tarihi düşük seviyelerde; yorumcular satışı 'korku, temel değil' olarak görüyor.",
+    "en": "Valuation is near historic lows; commentators call the selloff 'fear, not fundamentals'."
+   },
+   "case_against": {
+    "tr": "TurboTax ve QuickBooks için yapay zekâ riski gerçek ve temkinli rehberlik temelleri de etkiliyor; düşüş yılın büyük kısmında sürdü.",
+    "en": "AI risk to TurboTax/QuickBooks is real and the cautious guidance affects fundamentals; the slide has lasted most of the year."
+   },
+   "triggers": {
+    "tr": "İyileştirir: sezon (vergi dönemi) öncesi güçlü rehberlik. Kötüleştirir: yeni yapay zekâ ürünleri, zayıf abonelik büyümesi.",
+    "en": "Better: strong guidance ahead of tax season. Worse: new AI products, weak subscription growth."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Düşüşün yönü net ama sebep duygu ve rehberlik karışımı; tek bir doğrulanmış sürücü yok.",
+    "en": "The direction is clear but the cause is a mix of sentiment and guidance; no single verified driver."
+   },
+   "sources": [
+    {
+     "title": "247WallSt – Intuit sinks 12% as AI disruption fears spread",
+     "url": "https://247wallst.com/investing/2026/08/26/intuit-sinks-12-as-ai-disruption-fears-spread-from-turbotax-to-quickbooks-adobe-and-servicenow-drop-3/"
+    },
+    {
+     "title": "JournalArta – Intuit falls to $271.72",
+     "url": "https://journalarta.com/en/2026/11/27/intuit-stock-drops-to-271-72-as-bear-market-slump-deepens/"
+    }
+   ]
+  },
+  "CENT": {
+   "date": "2026-11-29",
+   "kind": "drop",
+   "cause": {
+    "tr": "4. çeyrek satış beklentinin altında kaldı ve FY27 için EPS ≥2,65 dolar rehberliği FY26'nın rekor 3,00 dolarının ~%12 altında; hisse 5 günde %18,4 düşüp 32,1 dolara indi. Şirkete özgü.",
+    "en": "Q4 sales missed and FY27 non-GAAP EPS guidance of at least $2.65 is ~12% below FY26's record $3.00; the stock fell 18.4% in five days to $32.1. Company-specific."
+   },
+   "case_for": {
+    "tr": "FY26'da rekor EPS (3,00 dolar) ve marj iyileşmesi; rehberlik 'en az' olarak verildi, tepki aşırı olabilir.",
+    "en": "Record FY26 EPS ($3.00) and margin gains; guidance was 'at least', so the reaction may be overdone."
+   },
+   "case_against": {
+    "tr": "Satışlar 3,1'den 2,9 milyar dolara geriledi ve yönetim kısa vadeli rüzgârlardan söz ediyor; geçmişte benzer düşüşten sonra 3 ayda ortalama -%6,1 (hist: 1 örnek).",
+    "en": "Sales fell from $3.1B to $2.9B and management cites near-term headwinds; after a similar drop in its history, 3-month average was -6.1% (hist: 1 sample)."
+   },
+   "triggers": {
+    "tr": "İyileştirir: bir sonraki çeyrekte satışların istikrar kazanması. Kötüleştirir: rehberliğin yeniden düşürülmesi.",
+    "en": "Better: sales stabilising next quarter. Worse: guidance cut again."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Sadece şirket açıklaması doğrulandı; hist verisi tek örnek.",
+    "en": "Only the company release is verified; the history has one sample."
+   },
+   "sources": [
+    {
+     "title": "Central Garden & Pet – Q4/FY2026 press release (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000887733/000088773326000024/q42026pressrelease.htm"
+    }
+   ]
+  },
+  "IMB.L": {
+   "date": "2026-11-29",
+   "kind": "rally",
+   "cause": {
+    "tr": "Altria'nın olası tamamen nakit teklif açıklaması (26 Kasım) ve Japan Tobacco'nun ortak alım çalışması haberi; hisse 5 günde ~%25,7 yükseldi. Şirkete özgü; fiyat/teklif henüz yok.",
+    "en": "Altria's disclosure of a possible all-cash offer (Nov 26) and a report that Japan Tobacco is studying a partnered deal; the stock rose ~25.7% in five days. Company-specific; no price or firm offer yet."
+   },
+   "case_for": {
+    "tr": "24 Aralık'a kadar kesin teklif gelirse, Japan Tobacco ile rekabet fiyatı yukarı itebilir.",
+    "en": "If a firm offer arrives by Dec 24, competition with Japan Tobacco could push the price up."
+   },
+   "case_against": {
+    "tr": "Imperial başvuru almadığını söylüyor; Altria vazgeçerse artışın bir kısmı geri verilir. Analistler sinerjiyi sınırlı görüyor.",
+    "en": "Imperial says it received no approach; if Altria walks, part of the gain unwinds. Analysts see limited synergies."
+   },
+   "triggers": {
+    "tr": "İyileştirir: kesin teklif. Kötüleştirir: Altria'nın çekilmesi.",
+    "en": "Better: a firm offer. Worse: Altria withdrawing."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Teklif ihtimali gerçek ama fiyatsız.",
+    "en": "A bid is plausible but unpriced."
+   },
+   "sources": [
+    {
+     "title": "Ad-hoc-news – Altria's cash-offer ambitions put Imperial on the clock until 24 December",
+     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/altria-s-cash-offer-ambitions-put-imperial-brands-on-the-clock-until-24-december/70565510"
+    },
+    {
+     "title": "Asktraders – Imperial shares jump 13%",
+     "url": "https://www.asktraders.com/analysis/imperial-brands-shares-jump-13-as-altria-weighs-cash-offer/"
+    }
+   ]
+  },
+  "SAN.PA": {
+   "date": "2026-11-29",
+   "kind": "rally",
+   "cause": {
+    "tr": "24 Kasım'da 41 milyar dolarlık Insmed alımı duyuruldu; ADR ilk gün ~%11, ertesi gün ~%4-5 yükseldi, Paris'te 5 günde ~%15. Şirkete özgü.",
+    "en": "The $41B Insmed acquisition was announced on Nov 24; the ADR rose ~11% on day one and ~4-5% the next day, ~15% over five days in Paris. Company-specific."
+   },
+   "case_for": {
+    "tr": "Dupixent sonrası büyüme boşluğunu adresliyor; 2028 sonuna kadar iş EPS'sine katkı hedefi.",
+    "en": "Addresses the post-Dupixent growth gap; accretion to business EPS targeted by end-2028."
+   },
+   "case_against": {
+    "tr": "%46 prim ve ~35 milyar dolarlık köprü kredisi; Brinsupri büyümesi yavaşlıyor (%44→%49→%29). DZ Bank 29 Kasım'da notu düşürdü.",
+    "en": "A 46% premium and a ~$35B bridge loan; Brinsupri growth is slowing (44%→49%→29%). DZ Bank downgraded on Nov 29."
+   },
+   "triggers": {
+    "tr": "İyileştirir: Brinsupri 4. çeyrek satışının ~1,4 milyar dolar/yıl hızının üstünde gelmesi. Kötüleştirir: düzenleyici engel, büyüme <%20.",
+    "en": "Better: Brinsupri Q4 sales above the ~$1.4B/year pace. Worse: a regulatory obstacle, growth below 20%."
+   },
+   "signal": "watch",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Anlaşma doğrulandı; değer Brinsupri'nin geleceğine bağlı.",
+    "en": "The deal is confirmed; value rests on Brinsupri's future."
+   },
+   "sources": [
+    {
+     "title": "Sanofi – Press release",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002"
+    },
+    {
+     "title": "TradingKey – SNY +10.97% on Nov 24",
+     "url": "https://www.tradingkey.com/news/market-movers/262320748-market-movers-sny-20261124"
+    }
+   ]
+  },
+  "SI=F": {
+   "date": "2026-11-29",
+   "kind": "rally",
+   "cause": {
+    "tr": "27 Kasım'da gümüş ~%5-10 sıçradı (~43,7-44,2 dolar), haftanın ~38 dolarlık dibinden toparlanma. Aynı sebepler: sıkılaşma beklentisi sonrası aşırı satış ve teknoloji hisselerinin sakinleşmesi.",
+    "en": "Silver jumped ~5-10% on Nov 27 (~$43.7-44.2), recovering from this week's ~$38 low; same drivers: an oversold bounce after tightening bets and calmer tech stocks."
+   },
+   "case_for": {
+    "tr": "Sanayi talebi (güneş, elektronik) ve altından daha sert düşüş sonrası güçlü tepki potansiyeli; zirveden ~%59 düşüş.",
+    "en": "Industrial demand (solar, electronics) and bounce potential after falling harder than gold; ~59% below its peak."
+   },
+   "case_against": {
+    "tr": "Gümüş altından iki kat dalgalı; Fed sıkılaşması sürerse yeni dip riski. Tek günlük %10 rakamı en zayıf kaynaktan.",
+    "en": "Silver is about twice as volatile as gold; a new low is possible if tightening continues. The 10% figure comes from the weakest source."
+   },
+   "triggers": {
+    "tr": "Altınla aynı: FOMC ve TÜFE; ayrıca altın/gümüş rasyosu.",
+    "en": "Same as gold: FOMC and CPI, plus the gold/silver ratio."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Hareket büyük ama sebep makro ve belirsiz.",
+    "en": "A big move, but the cause is macro and uncertain."
+   },
+   "sources": [
+    {
+     "title": "FinanceFeeds – Gold $3,650 rebound, silver up 6%",
+     "url": "https://financefeeds.com/gold-price-today-3650-friday-rebound-from-15-month-low-silver-up-6-percent-bull-3742-bear-3567/"
+    },
+    {
+     "title": "StoneX – Bullion weekly round-up",
+     "url": "https://www.stonex.com/en/insights/precious-metals-stonex-bullion-weekly-round-up-110226-persistently-sour-sentiment-but-some-bargain-hunting/"
+    }
+   ]
+  }
+ }
+}
