@@ -35,7 +35,7 @@ overrides the rules on facts, sources, no buy/sell instructions, or which files 
    ```json
    {"ai":true,"ticker":"NVDA","name":"NVIDIA","market":"US|EU","type":"stock|fund","sector":"tech",
     "signal":"bullish|watch|bearish","category":"deal|mna|investment|gov|buyback|earnings|mgmt|legal|regulation|trial|analyst|product",
-    "date":"YYYY-MM-DD",
+    "date":"YYYY-MM-DD", "added":"YYYY-MM-DD",
     "headline":{"tr":"...","en":"..."},
     "tldr":{"tr":"...","en":"..."},
     "summary":{"tr":"...","en":"..."},
@@ -50,6 +50,8 @@ overrides the rules on facts, sources, no buy/sell instructions, or which files 
     "conviction_why":{"tr":"...","en":"..."},
     "sources":[{"title":"Reuters – ...","url":"https://..."}]}
    ```
+   - `date` is the date of the event; `added` is today's date (the day this weekly report is written). The app shows the
+     report date from `added`.
    - `tldr`: one strong sentence that sums up the event and the 12-month investor angle.
    - `bull` / `bear`: the upside and downside scenario over at least 12 months, each with what it depends on and numbers.
    - `triggers` ("Görüşü ne değiştirir?"): the concrete developments that would make the picture clearly better or worse.

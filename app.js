@@ -305,11 +305,13 @@ function renderSectors() {
 
 function renderFeatured() {
   const t = T();
-  const ai = items.filter(x => x.ai && (!F.market || x.market === F.market) && (!F.sector || x.sector === F.sector)).slice(0, 12);
+  // en son yazılan rapor önce (added = analizin yazıldığı gün), sonra olay tarihi
+  const ai = items.filter(x => x.ai && (!F.market || x.market === F.market) && (!F.sector || x.sector === F.sector))
+    .sort((a, b) => (b.added || b.date || '').localeCompare(a.added || a.date || '') || (b.date || '').localeCompare(a.date || '')).slice(0, 12);
   const show = ai.length && !F.q && F.source !== 'auto';
   $('#featBlock').hidden = !show;
   if (!show) return;
-  const last = ai.map(x => x.date).sort().at(-1);
+  const last = ai.map(x => x.added || x.date).sort().at(-1);   // raporun yazıldığı gün
   $('#featBadge').textContent = `${t.weekly}${last ? ' · ' + new Date(last + 'T00:00:00').toLocaleDateString(lang, { day: 'numeric', month: 'long' }) : ''}`;
   $('#feat').innerHTML = ai.map(x => `
     <article class="fcard" data-id="${esc(itemKey(x))}" tabindex="0">
