@@ -3,25 +3,6 @@
  "basis": "ABD + Avrupa sektör fonlarının 3 aylık ortalama getirisi",
  "sectors": [
   {
-   "key": "health",
-   "name": "Sağlık",
-   "etf_us": "XLV",
-   "etf_eu": "EXV4.DE",
-   "us": {
-    "m1": -2.2,
-    "m3": 5.3,
-    "y1": 17.1
-   },
-   "eu": {
-    "m1": 1.9,
-    "m3": 11.1,
-    "y1": 13.1
-   },
-   "score": 8.2,
-   "rank": 1,
-   "active": true
-  },
-  {
    "key": "staples",
    "name": "Temel tüketim",
    "etf_us": "XLP",
@@ -32,11 +13,30 @@
     "y1": 14.9
    },
    "eu": {
-    "m1": 2.7,
-    "m3": 10.1,
-    "y1": 12.4
+    "m1": 1.8,
+    "m3": 11.2,
+    "y1": 14.3
    },
-   "score": 8.2,
+   "score": 8.7,
+   "rank": 1,
+   "active": true
+  },
+  {
+   "key": "health",
+   "name": "Sağlık",
+   "etf_us": "XLV",
+   "etf_eu": "EXV4.DE",
+   "us": {
+    "m1": -2.2,
+    "m3": 5.3,
+    "y1": 17.1
+   },
+   "eu": {
+    "m1": 3.5,
+    "m3": 11.8,
+    "y1": 13.7
+   },
+   "score": 8.6,
    "rank": 2,
    "active": true
   },
@@ -51,30 +51,30 @@
     "y1": -0.1
    },
    "eu": {
-    "m1": 2.8,
-    "m3": 8.8,
-    "y1": 19.5
+    "m1": 4.2,
+    "m3": 10.3,
+    "y1": 20.5
    },
-   "score": 6.0,
+   "score": 6.7,
    "rank": 3,
    "active": true
   },
   {
-   "key": "discretionary",
-   "name": "Tüketici (otomotiv, perakende)",
-   "etf_us": "XLY",
-   "etf_eu": "EXV5.DE",
+   "key": "energy",
+   "name": "Enerji",
+   "etf_us": "XLE",
+   "etf_eu": "EXH1.DE",
    "us": {
-    "m1": 5.2,
-    "m3": 6.0,
-    "y1": 2.7
+    "m1": -9.9,
+    "m3": -2.6,
+    "y1": 40.0
    },
    "eu": {
-    "m1": -0.2,
-    "m3": -6.2,
-    "y1": -18.6
+    "m1": -3.0,
+    "m3": 2.7,
+    "y1": 37.6
    },
-   "score": -0.1,
+   "score": 0.1,
    "rank": 4,
    "active": true
   },
@@ -89,31 +89,12 @@
     "y1": 6.3
    },
    "eu": {
-    "m1": 3.4,
-    "m3": 0.7,
-    "y1": 0.1
+    "m1": 1.0,
+    "m3": -1.1,
+    "y1": -0.6
    },
-   "score": -0.2,
+   "score": -1.1,
    "rank": 5,
-   "active": true
-  },
-  {
-   "key": "energy",
-   "name": "Enerji",
-   "etf_us": "XLE",
-   "etf_eu": "EXH1.DE",
-   "us": {
-    "m1": -9.9,
-    "m3": -2.6,
-    "y1": 40.0
-   },
-   "eu": {
-    "m1": -8.2,
-    "m3": -0.5,
-    "y1": 33.6
-   },
-   "score": -1.6,
-   "rank": 6,
    "active": true
   },
   {
@@ -127,9 +108,28 @@
     "y1": -3.8
    },
    "eu": {
-    "m1": -0.9,
-    "m3": -3.4,
-    "y1": 10.8
+    "m1": 0.2,
+    "m3": -3.3,
+    "y1": 11.4
+   },
+   "score": -1.6,
+   "rank": 6,
+   "active": true
+  },
+  {
+   "key": "discretionary",
+   "name": "Tüketici (otomotiv, perakende)",
+   "etf_us": "XLY",
+   "etf_eu": "EXV5.DE",
+   "us": {
+    "m1": 5.2,
+    "m3": 6.0,
+    "y1": 2.7
+   },
+   "eu": {
+    "m1": -3.3,
+    "m3": -9.3,
+    "y1": -19.7
    },
    "score": -1.7,
    "rank": 7,
@@ -146,11 +146,11 @@
     "y1": 11.3
    },
    "eu": {
-    "m1": -1.1,
-    "m3": -4.8,
-    "y1": 9.0
+    "m1": -0.7,
+    "m3": -3.5,
+    "y1": 10.6
    },
-   "score": -3.2,
+   "score": -2.5,
    "rank": 8,
    "active": true
   },
@@ -165,9 +165,9 @@
     "y1": 7.6
    },
    "eu": {
-    "m1": 1.9,
+    "m1": 2.3,
     "m3": -10.4,
-    "y1": 16.1
+    "y1": 16.7
    },
    "score": -5.5,
    "rank": 9,
@@ -184,11 +184,11 @@
     "y1": 14.4
    },
    "eu": {
-    "m1": -8.2,
-    "m3": -6.1,
-    "y1": 12.9
+    "m1": -9.1,
+    "m3": -6.8,
+    "y1": 12.0
    },
-   "score": -8.0,
+   "score": -8.3,
    "rank": 10,
    "active": true
   },
@@ -203,11 +203,11 @@
     "y1": 17.0
    },
    "eu": {
-    "m1": -5.6,
-    "m3": -18.9,
-    "y1": 14.5
+    "m1": -5.2,
+    "m3": -18.2,
+    "y1": 18.4
    },
-   "score": -9.8,
+   "score": -9.4,
    "rank": 11,
    "active": false
   },
@@ -222,11 +222,11 @@
     "y1": -14.6
    },
    "eu": {
-    "m1": -4.4,
-    "m3": -11.4,
-    "y1": -8.3
+    "m1": -5.9,
+    "m3": -13.9,
+    "y1": -7.5
    },
-   "score": -14.1,
+   "score": -15.3,
    "rank": 12,
    "active": true
   }
