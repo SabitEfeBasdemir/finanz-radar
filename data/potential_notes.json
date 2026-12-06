@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "notes": {
   "PFE": {
    "date": "2026-11-18",
@@ -132,23 +132,128 @@
    ]
   },
   "AMTM": {
-   "date": "2026-11-29",
+   "date": "2026-12-05",
    "text": {
-    "tr": "Amentum 23 Kasım'da ilk kez 500 milyon dolarlık hisse geri alım programı açıkladı; FY26'da gelir 13,8 milyar dolar, düzeltilmiş FAVÖK 1.132 milyon dolar, birikmiş sipariş 48,3 milyar dolar (yıllık gelirin ~3,5 katı), net borç/FAVÖK 2,7x. Yıl içinde 17 milyar dolarlık yeni sözleşme kazandı (UK SMR 406 milyon dolar, CALFIRE 425 milyon dolar, NASA COSMOS ~500 milyon dolar).",
-    "en": "On Nov 23 Amentum announced its first-ever $500M buyback; FY26 revenue was $13.8B, adjusted EBITDA $1,132M, backlog $48.3B (~3.5x annual revenue) and net leverage 2.7x. It won $17B of awards in the year (UK SMR $406M, CALFIRE $425M, NASA COSMOS ~$500M)."
+    "tr": "Amentum, NASA ve savunma/uzay işlerinde sözleşme alıyor: Ağustos 2026'da NASA Langley için 974 milyon dolarlık bakım-operasyon sözleşmesi ve Ağustos 2025'te ~4 milyar dolar tavanlı 10 yıllık Space Force menzil sözleşmesi doğrulandı. Aralık haftasındaki sözleşme haberini doğrulayamadım.",
+    "en": "Amentum keeps landing NASA and defence/space work: a $974M NASA Langley contract (Aug 2026) and a 10-year Space Force range contract with a ~$4B ceiling (Aug 2025) are verified. I could not verify a specific December-week contract."
    },
    "precedent": {
-    "tr": "Yakın doğrulanmış emsal bulamadım. Ana risk: gelir FY26'da %4 düştü ve NASA personel talimatı FY27 gelirini ~%1 etkileyebilir.",
-    "en": "I found no close verified precedent. Key risk: revenue fell 4% in FY26 and a NASA workforce directive could cut FY27 revenue by ~1%."
+    "tr": "Yakın bir emsal doğrulayamadım. Ana risk: hükümet sözleşmelerinde marjlar düşük ve ödül tavanı gerçek gelir değil.",
+    "en": "No close precedent verified. Key risk: thin government-services margins, and award ceilings are not revenue."
    },
    "sources": [
     {
-     "title": "Amentum – 8-K, Q4 FY2026 results (Nov 23, 2026)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0002011286/000162828026075523/exhibit991-november232026.htm"
+     "title": "Morningstar – Amentum gets $974M NASA Langley contract",
+     "url": "https://www.morningstar.com/news/dow-jones/202608206924/amentum-gets-974-million-nasa-langley-contract"
     },
     {
-     "title": "Amentum – Q3 FY2026 results",
-     "url": "https://www.financialcontent.com/article/bizwire-2026-8-10-amentum-reports-third-quarter-fiscal-year-2026-results"
+     "title": "Nasdaq – Amentum awarded $4B Space Force range contract",
+     "url": "https://www.nasdaq.com/articles/amentum-awarded-4-bln-10-year-space-force-range-contract-ussf"
+    }
+   ]
+  },
+  "TTEK": {
+   "date": "2026-12-03",
+   "text": {
+    "tr": "NASA, Tetra Tech'i sekiz yıllık, 1,4 milyar dolarlık çoklu-ödüllü bir lojistik anlaşması (BPA) için seçti. Tavan değer birden fazla firma arasında paylaşıldığı için Tetra Tech'in garantili geliri bundan küçük; yine de federal lojistikte kalıcı bir kapı açıyor.",
+    "en": "NASA picked Tetra Tech for an eight-year, $1.4B multiple-award blanket purchase agreement for logistics. The ceiling is shared among several firms, so guaranteed revenue is smaller; it still opens a durable federal logistics channel."
+   },
+   "precedent": {
+    "tr": "Yakın ve doğrulanmış bir emsal bulamadım. Ana risk: çoklu-ödüllü sözleşmelerde iş, görev emirleri için rekabetle kazanılır; ödül gelir garantisi değildir.",
+    "en": "No close verified precedent found. Key risk: on multiple-award contracts, work is won through competed task orders; the award is not guaranteed revenue."
+   },
+   "sources": [
+    {
+     "title": "Bloomberg Government – Tetra Tech gets $1.4B NASA BPA",
+     "url": "https://news.bgov.com/federal-contracting/tetra-tech-gets-1-4b-multiple-award-nasa-blanket-buy-pact"
+    },
+    {
+     "title": "Goldesel – Tetra Tech NASA",
+     "url": "https://goldesel.de/aktien/news/tetra-tech-aktie-nasa-wahlt-konzern-fur-logistikvereinbarung-uber-14-milliarden-dollar"
+    }
+   ]
+  },
+  "NEO": {
+   "date": "2026-11-30",
+   "text": {
+    "tr": "MolDX, NeoGenomics'in RaDaR ST testini evre II-IV kolorektal kanserde nüksü izlemek için Medicare kapsamına aldı. Bu, şirketin son 13 ayda aldığı dördüncü RaDaR ST onayı; test böylece büyük bir hasta grubunda geri ödemeye kavuşuyor.",
+    "en": "MolDX approved Medicare coverage for NeoGenomics' RaDaR ST test to monitor recurrence in stage II-IV colorectal cancer. It is the fourth RaDaR ST approval in 13 months, giving the test reimbursement in a large patient group."
+   },
+   "precedent": {
+    "tr": "Şirket 2022'de aynı kolorektal endikasyon için MolDX başvurusunda başarısız olmuştu; yani kapsam kazanımı geç ve zor geldi. Emsal getiri verisini doğrulayamadım. Ana risk: kapsam otomatik hacim değil, rakip MRD testleri güçlü.",
+    "en": "The company failed its 2022 MolDX bid for the same colorectal indication, so coverage came late and hard. I could not verify peer growth numbers. Key risk: coverage is not automatic volume, and rival MRD tests are strong."
+   },
+   "sources": [
+    {
+     "title": "CancerNetwork – Medicare covers RaDaR ST in CRC",
+     "url": "https://www.cancernetwork.com/view/medicare-covers-radar-st-mrd-assay-for-recurrence-monitoring-in-colorectal-cancer"
+    },
+    {
+     "title": "Fierce Biotech – NeoGenomics secures coverage",
+     "url": "https://www.fiercebiotech.com/medtech/neogenomics-secures-medicare-coverage-radar-st-colorectal-cancer"
+    }
+   ]
+  },
+  "ACHC": {
+   "date": "2026-11-05",
+   "text": {
+    "tr": "Acadia'nın 3. çeyrek ayarlı hisse başı kârı 0,60 dolar (beklenti 0,46), geliri 895,3 milyon dolar (beklenti +%3). Ancak analistler beklenti aşımını destekleyici ödemeler ve zayıflayan ticari sigorta karışımıyla ilişkilendiriyor. Hisse son bir yılda ~%68 düşmüştü, son ayda +%18,6.",
+    "en": "Acadia's Q3 adjusted EPS was $0.60 (vs $0.46) and revenue $895.3M (3% above estimates). Analysts tie the beat to supplemental payments and a weaker commercial mix. The stock had fallen ~68% over the past year and is up 18.6% over the last month."
+   },
+   "precedent": {
+    "tr": "Aynı dönemde Acadia 179 milyon dolarlık yatırımcı davası uzlaşmasını (Nisan 2026) ve eski CEO'nun geri dönüşünü yaşadı. Yakın bir toparlanma emsali doğrulayamadım. Ana risk: hukuki soruşturmalar ve ödeme kalitesi.",
+    "en": "Acadia also had a $179M investor class settlement (April 2026) and the reinstatement of its former CEO. I could not verify a close recovery precedent. Key risk: legal exposure and earnings quality."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Acadia beats big, raises guidance",
+     "url": "https://finviz.com/news/417355/acadia-healthcare-beats-big-and-raises-guidance-again-but-a-florida-windfall-and-weak-commercial-mix-temper-the-quality-of-the-quarter"
+    },
+    {
+     "title": "Bloomberg Law – $179M investor deal",
+     "url": "https://news.bloomberglaw.com/securities-law/acadias-179-million-investor-class-deal-gets-court-sendoff"
+    }
+   ]
+  },
+  "PENG": {
+   "date": "2026-06-03",
+   "text": {
+    "tr": "Penguin Solutions, yapay zekâ altyapısını CDW kanalıyla satma anlaşması (Mayıs 2025) yaptı ve 2026 Dell Küresel İttifak AI Ortağı ödülünü aldı. Yeni SSD ürününü ve fiyat etkisini doğrulayamadım; hisse son 3 ayda ~%15 düşük.",
+    "en": "Penguin Solutions signed a CDW channel agreement for its AI infrastructure (May 2025) and won Dell's 2026 Global Alliances AI Partner of the Year. I could not verify the new SSD launch or its price effect; the stock is ~15% lower over three months."
+   },
+   "precedent": {
+    "tr": "Doğrulanmış yakın bir emsal yok. Ana risk: kanal anlaşmaları ciro garantisi vermez; hisse yapay zekâ donanım döngüsüne duyarlı.",
+    "en": "No verified close precedent. Key risk: channel deals do not guarantee revenue, and the stock is sensitive to the AI-hardware cycle."
+   },
+   "sources": [
+    {
+     "title": "Penguin Solutions – CDW agreement",
+     "url": "https://ir.penguinsolutions.com/news/news-details/2025/Penguin-Solutions-Signs-Agreement-with-CDW-Expanding-Customer-Reach-for-AI-Infrastructure-Offerings/default.aspx"
+    },
+    {
+     "title": "Business Wire – Dell partner award",
+     "url": "https://www.businesswire.com/news/home/20260603497947/en/Penguin"
+    }
+   ]
+  },
+  "WT": {
+   "date": "2026-12-04",
+   "text": {
+    "tr": "WisdomTree'nin (WT) kripto ETP'leri SEC'in Eylül 2025'te onayladığı genel listeleme standartlarından fayda görüyor; Cboe, WisdomTree Bitcoin Fund'ı bu standarda taşımak için Aralık 2025'te başvurdu. Gelire etkisini doğrulayamadım; hisse 3 ayda ~%15 düşük.",
+    "en": "WisdomTree (WT) crypto ETPs benefit from the SEC's September 2025 generic listing standards; Cboe filed in December 2025 to move the WisdomTree Bitcoin Fund onto them. I could not verify the revenue effect; the stock is ~15% lower over three months."
+   },
+   "precedent": {
+    "tr": "Gelir ve fon akışı etkisi için doğrulanmış emsal yok. Ana risk: kripto fon akışları oynak ve ücret rekabeti sert.",
+    "en": "No verified precedent for revenue or flow effects. Key risk: crypto fund flows are volatile and fee competition is intense."
+   },
+   "sources": [
+    {
+     "title": "Dechert – Generic listing standards for crypto ETPs",
+     "url": "https://www.dechert.com/knowledge/onpoint/2025/10/generic-listing-standards-for-crypto-and-commodity-etps--what-it.html"
+    },
+    {
+     "title": "SEC – Cboe BZX filing (WisdomTree Bitcoin Fund)",
+     "url": "https://www.sec.gov/files/rules/sro/cboebzx/2025/34-104454.pdf"
     }
    ]
   }

@@ -1,39 +1,39 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "notes": {
   "NVDA": {
-   "date": "2026-11-22",
+   "date": "2026-12-04",
    "kind": "drop",
    "cause": {
-    "tr": "20 Kasım'da %14 düşüşle 125,53 dolar: WSJ'ye göre SEC'in sivil soruşturması ve Kaliforniya Başsavcısı'nın celbi, üstüne Fed artışı korkusuyla genel AI satışı (S&P 500 -%3,6, Nasdaq ~-%5). Sebep büyük ölçüde şirkete özgü, ama sektör satışı etkiyi büyüttü.",
-    "en": "Down 14% to $125.53 on Nov 20: the WSJ-reported SEC civil probe and California AG subpoena, on top of a broad AI selloff on Fed-hike fears (S&P 500 -3.6%, Nasdaq ~-5%). Largely company-specific, amplified by the sector rout."
+    "tr": "Huang'ın Kongre ifadeleri ve çip yönlendirme endişeleri 2-4 Aralık'ta hissede %3-5'lik günlük düşüşler yarattı (radar: 1 günde ~%7,8). Hisse yıl başından ~%20 aşağıda.",
+    "en": "Huang's congressional testimony and chip-diversion concerns caused 3-5% daily drops on Dec 2-4 (radar: ~7.8% in one day). The stock is ~20% down year to date."
    },
    "case_for": {
-    "tr": "Q3 geliri 115,8 milyar dolar, 4. çeyrek rehberliği ~130 milyar dolar; zirveden ~%47 düşüş, kâr çarpanını on yılın en düşüğüne indirdi (otomatik haber başlığı). Soruşturmalar para cezasıyla sınırlı kalırsa aşırı tepki olabilir.",
-    "en": "Q3 revenue was $115.8B with ~$130B guided; a ~47% drop from the high compressed the earnings multiple to a decade low (per an automatic news headline). If the probes end in limited fines this may be an overreaction."
+    "tr": "Yapay zekâ talebi sürüyor, ihracat uyumu açıklaması şirketin tutumunu gösteriyor; hukuki riskler çoğunlukla ceza ve yönetişimle sınırlı olabilir.",
+    "en": "AI demand continues, and the company says it complies with export rules; legal risks may be largely limited to fines and governance."
    },
    "case_against": {
-    "tr": "SEC açıklama soruşturması tek kaynaklı ama ciddi; lider boşluğu, Çin ihracat denetimi ve müşterilerin alternatif çiplere kayması riski sürüyor. Geçmişte benzer sert düşüşlerden sonra 3 ayda ortalama toparlanma görülmedi (hist: 1 örnek, 3 ayda -%8,2).",
-    "en": "The SEC disclosure probe is single-sourced but serious; the leadership gap, China export scrutiny and customer diversification persist. History shows no 3-month rebound after similar drops (hist: 1 case, -8.2% over 3 months)."
+    "tr": "Adalet Bakanlığı celpleri, çelişen ifadeler ve SEC soruşturması üst üste biniyor; daha kötü haber akışı mümkün.",
+    "en": "DOJ subpoenas, conflicting testimony and the SEC probe stack up; more bad news is possible."
    },
    "triggers": {
-    "tr": "Kalıcı CEO atanması; SEC/Kaliforniya açıklamaları; ABD çip ihracat kuralları; şubat'taki 4. çeyrek sonuçları.",
-    "en": "A permanent CEO; SEC/California disclosures; US chip-export rules; Q4 results in February."
+    "tr": "Daha iyi: soruşturmaların cezayla kapanması. Daha kötü: resmi suçlama, lisans kısıtı.",
+    "en": "Better: probes closing with fines. Worse: formal charges, licence curbs."
    },
    "signal": "watch",
    "conviction": "low",
    "conviction_why": {
-    "tr": "Tek kaynaklı SEC haberi ve tek örneklik geçmiş veri; yön belirsiz.",
-    "en": "A single-sourced SEC report and a one-case history; direction is uncertain."
+    "tr": "Olay hızlı gelişiyor ve haberler çelişkili.",
+    "en": "The story is fast-moving and reports conflict."
    },
    "sources": [
     {
-     "title": "InvestmentNews – Embattled Nvidia faces SEC probe",
-     "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054"
+     "title": "Computing – Nvidia shares fall",
+     "url": "https://www.computing.co.uk/news/2026/government/nvidia-shares-drop-huang-questions-china-chip-smuggling"
     },
     {
-     "title": "FX Leaders – Nvidia plunges 14%",
-     "url": "https://www.fxleaders.com/news/2026/11/21/nasdaq-100-suffers-worst-week-since-2020-as-nvidia-plunges-14-on-regulatory-probe/"
+     "title": "StockAnalysis – Nvidia tumbles after Senate hearing",
+     "url": "https://stockanalysis.com/news/huang-senate-banking-hearing-geopolitics/"
     }
    ]
   },
@@ -606,6 +606,282 @@
     {
      "title": "StoneX – Bullion weekly round-up",
      "url": "https://www.stonex.com/en/insights/precious-metals-stonex-bullion-weekly-round-up-110226-persistently-sour-sentiment-but-some-bargain-hunting/"
+    }
+   ]
+  },
+  "DLX": {
+   "date": "2026-12-04",
+   "kind": "drop",
+   "cause": {
+    "tr": "2 Aralık'ta ön 2027 tahmini: gelir 2,12-2,16 milyar dolar, beklenti ~2,21-2,25 milyar; hisse ~%12 düşüp 52 haftanın dibine indi (radar: 5 günde ~%21,6). Kâr tahmini (4,00-4,25 dolar) beklentiyle uyumlu; sorun gelir.",
+    "en": "On Dec 2 preliminary FY27 guidance showed revenue of $2.12-2.16B vs ~$2.21-2.25B expected; the stock fell ~12% to a 52-week low (radar: ~21.6% in 5 days). EPS guidance ($4.00-4.25) matched estimates; the issue is revenue."
+   },
+   "case_for": {
+    "tr": "Kâr tahmini beklentiyle uyumlu ve 2026 kâr tahmini korundu; düşüş büyük ölçüde gelir endişesi, yani aşırı tepki olabilir.",
+    "en": "EPS guidance matched and 2026 guidance was kept; the drop is mostly about revenue, so it may be an overreaction."
+   },
+   "case_against": {
+    "tr": "Gelir tahmininin altında kalması, hukuki/yeniden yapılanma belirsizliği ve zayıf trend düşüşün sürebileceğini gösteriyor.",
+    "en": "The revenue shortfall, legal/restructuring uncertainty and weak trend suggest the decline may continue."
+   },
+   "triggers": {
+    "tr": "Daha iyi: Q4 sonuçlarında gelir istikrarı. Daha kötü: tahminin tam sürümünde kâr marjı düşüşü.",
+    "en": "Better: stable revenue in Q4 results. Worse: margin erosion in the full guidance."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Şirkete özgü ama kaynaklar toplayıcı siteler; tam tahmin henüz yok.",
+    "en": "Company-specific, but sources are aggregators and the full guidance is not out yet."
+   },
+   "sources": [
+    {
+     "title": "KuCoin – Deluxe drops 12% as 2027 revenue outlook misses",
+     "url": "https://www.kucoin.com/news/flash/deluxe-stock-drops-12-as-2027-revenue-outlook-misses-estimates"
+    },
+    {
+     "title": "MarketBeat – Deluxe new 52-week low",
+     "url": "https://www.marketbeat.com/instant-alerts/price-deluxe-nyse-dlx-sets-new-52-week-low-whats-next-2026-12-03/"
+    }
+   ]
+  },
+  "GRF.MC": {
+   "date": "2026-12-04",
+   "kind": "drop",
+   "cause": {
+    "tr": "2 Aralık'ta CEO José Ignacio Abia'nın 31 Mart 2027'de ayrılacağı açıklandı; 2026 tahmini korundu, ABD'de hisse ~%4,6-5,4 düştü. Radardaki ~%17'lik 5 günlük düşüşün tamamını bu haber açıklamıyor; geri kalanı doğrulanamadı.",
+    "en": "On Dec 2 Grifols said CEO José Ignacio Abia will step down on Mar 31, 2027; 2026 guidance was kept and the US shares fell ~4.6-5.4%. That does not explain the full ~17% five-day drop in the radar; the rest is unverified."
+   },
+   "case_for": {
+    "tr": "Tahmin korundu; yönetici geçişi planlı ve hisse zaten yılbaşından ~%20 düşük.",
+    "en": "Guidance was kept; the transition is planned and the stock is already ~20% lower year to date."
+   },
+   "case_against": {
+    "tr": "Güven sorunu (geçmiş muhasebe tartışmaları) ve açıklanamayan düşüş, kötü haber riskinin sürdüğünü gösteriyor.",
+    "en": "The trust issue (past accounting disputes) and an unexplained decline suggest more bad news may follow."
+   },
+   "triggers": {
+    "tr": "Daha iyi: yeni CEO'nun net atanması. Daha kötü: borç veya tahmin revizyonu.",
+    "en": "Better: a credible new CEO. Worse: a debt or guidance revision."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Düşüşün büyük kısmı doğrulanamadı.",
+    "en": "Much of the drop is unverified."
+   },
+   "sources": [
+    {
+     "title": "StockStory – Why Grifols stock is nosediving",
+     "url": "https://stockstory.org/us/stocks/nasdaq/grfs/news/why-up-down/why-grifols-stock-is-nosediving"
+    },
+    {
+     "title": "MarketBeat – Grifols shares gap down",
+     "url": "https://www.marketbeat.com/instant-alerts/price-grifols-nasdaq-grfs-shares-gap-down-heres-why-2026-12-01/"
+    }
+   ]
+  },
+  "UNF": {
+   "date": "2026-12-04",
+   "kind": "drop",
+   "cause": {
+    "tr": "2 Aralık'ta FTC, yedi eyalet ve Kanada Cintas'ın 5,5 milyar dolarlık alımını engellemek için dava açtı; UniFirst anlaşma primini kaybetme riskiyle ~%12,6 düştü.",
+    "en": "On Dec 2 the FTC, seven states and Canada sued to block Cintas's $5.5B takeover; UniFirst fell ~12.6% on the risk of losing the deal premium."
+   },
+   "case_for": {
+    "tr": "Cintas savunacağını söylüyor, elden çıkarma uzlaşması mümkün; engellenirse 350 milyon dolar ters fesih bedeli ödenecek.",
+    "en": "Cintas says it will fight, divestiture settlements are possible, and a block triggers a $350M reverse termination fee."
+   },
+   "case_against": {
+    "tr": "İki ülkenin eş zamanlı davası güçlü; engellenirse hisse bağımsız değerine inebilir.",
+    "en": "Simultaneous suits in two countries are strong; if blocked the stock may fall to standalone value."
+   },
+   "triggers": {
+    "tr": "Daha iyi: uzlaşma. Daha kötü: hızlı dava takvimi ve sert hakim değerlendirmesi.",
+    "en": "Better: a settlement. Worse: a quick trial date and a tough judicial read."
+   },
+   "signal": "watch",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Düşüşün nedeni net ve doğrulanmış; sonuç mahkemeye bağlı.",
+    "en": "The cause is clear and verified; the outcome depends on the court."
+   },
+   "sources": [
+    {
+     "title": "Boston Globe – Cintas/UniFirst lawsuit",
+     "url": "https://www.bostonglobe.com/2026/12/04/business/cintas-unifirst-merger-ftc-antitrust-lawsuit/"
+    },
+    {
+     "title": "Finimize – Cintas plans to fight regulators",
+     "url": "https://finimize.com/content/cintas-plans-to-fight-regulators-over-unifirst-deal"
+    }
+   ]
+  },
+  "SREN.SW": {
+   "date": "2026-12-04",
+   "kind": "drop",
+   "cause": {
+    "tr": "4 Aralık'ta Swiss Re 2027 hisse başı kâr hedefini 15 dolar koydu (beklenti ~15,6), mülk sigortasında rekabet baskısını gerekçe gösterdi; hisse ~%5,8 düştü. 1 milyar dolarlık olağanüstü geri alım açıklandı.",
+    "en": "On Dec 4 Swiss Re set a 2027 EPS target of $15 (vs ~$15.6), citing property-market competition; the stock fell ~5.8%. A $1bn extraordinary buyback was announced."
+   },
+   "case_for": {
+    "tr": "Hedef beklentinin yalnızca ~%4 altında, ROE >%14 korundu ve geri alım başlıyor: tepki abartılı olabilir.",
+    "en": "The target is only ~4% below consensus, ROE >14% was kept and a buyback starts: the reaction may be exaggerated."
+   },
+   "case_against": {
+    "tr": "Fiyat döngüsünün zirveyi geçtiği sinyali; tüm sektörü etkileyebilir, hedefler yeniden düşebilir.",
+    "en": "A signal that the pricing cycle peaked; it could hit the whole sector and targets could fall again."
+   },
+   "triggers": {
+    "tr": "Daha iyi: Ocak yenilemelerinde istikrar. Daha kötü: ek fiyat düşüşü veya büyük hasar yılı.",
+    "en": "Better: stable January renewals. Worse: further price falls or a big loss year."
+   },
+   "signal": "watch",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Gerekçe doğrulandı; belirsizlik sektör fiyat döngüsü.",
+    "en": "The cause is verified; the uncertainty is the sector pricing cycle."
+   },
+   "sources": [
+    {
+     "title": "Swiss Re – 2027 targets",
+     "url": "https://www.swissre.com/media/press-release/pr-20261204-swiss-re-targets-2027.html"
+    },
+    {
+     "title": "Finimize – Swiss Re lower 2027 profit target",
+     "url": "https://finimize.com/content/swiss-re-set-a-lower-2027-profit-target"
+    }
+   ]
+  },
+  "ARGX.BR": {
+   "date": "2026-12-04",
+   "kind": "rally",
+   "cause": {
+    "tr": "2 Aralık'ta empasiprubart'ın 3. faz MMN çalışmasında IVIg'yi geçmesiyle hisse ~%16 yükseldi (radar: 5 günde ~%22,7).",
+    "en": "On Dec 2 empasiprubart beat IVIg in the Phase 3 MMN trial and the stock rose ~16% (radar: ~22.7% in five days)."
+   },
+   "case_for": {
+    "tr": "Birincil ve kilit ikincil hedefler tuttu; ikinci bir ürün yolu.",
+    "en": "Primary and key secondary endpoints were met; a second product path."
+   },
+   "case_against": {
+    "tr": "MMN küçük pazar, hisse zaten primli; onay belirsiz.",
+    "en": "MMN is a small market, the stock has re-rated, and approval is not secured."
+   },
+   "triggers": {
+    "tr": "Daha iyi: başvuru kabulü. Daha kötü: güvenlik sinyali.",
+    "en": "Better: filing acceptance. Worse: a safety signal."
+   },
+   "signal": "bullish",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Klinik veri sağlam; fiyat ve pazar büyüklüğü belirsiz.",
+    "en": "Clinical data are solid; price and market size are uncertain."
+   },
+   "sources": [
+    {
+     "title": "BioPharma Dive – argenx empasiprubart",
+     "url": "https://biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123"
+    },
+    {
+     "title": "Clinical Trials Arena – argenx",
+     "url": "https://www.clinicaltrialsarena.com/?p=262779"
+    }
+   ]
+  },
+  "LSCC": {
+   "date": "2026-12-04",
+   "kind": "rally",
+   "cause": {
+    "tr": "NSA'nın kuantum sonrası şifreleme uyarısıyla bir günde ~%16 (radar: 5 günde ~%39). Haber tek kaynaklı.",
+    "en": "Up ~16% in a day on the NSA post-quantum encryption warning (radar: ~39% in five days). The news is single-sourced."
+   },
+   "case_for": {
+    "tr": "Lattice zaten CNSA 2.0 uyumlu FPGA'lar sunuyor; 2030 federal takvimi uzun bir talep yolu açıyor.",
+    "en": "Lattice already sells CNSA 2.0-ready FPGAs; the 2030 federal timeline gives a long demand runway."
+   },
+   "case_against": {
+    "tr": "Sipariş yok; +%39'luk haftadan sonra geri çekilme olası.",
+    "en": "No orders yet; a pullback is likely after +39% in a week."
+   },
+   "triggers": {
+    "tr": "Daha iyi: tasarım kazancı. Daha kötü: Şubat bilançosunda ivme kaybı.",
+    "en": "Better: design wins. Worse: slowing momentum in February."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Tek kaynak ve aşırı hareket.",
+    "en": "Single source and an extreme move."
+   },
+   "sources": [
+    {
+     "title": "TIKR – Lattice soars on NSA warning",
+     "url": "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this"
+    }
+   ]
+  },
+  "PANW": {
+   "date": "2026-12-04",
+   "kind": "rally",
+   "cause": {
+    "tr": "3 Aralık'ta siber güvenlik hisseleri yapay zekâ ajanı güvenliği ve şifreleme endişeleriyle sıçradı: PANW ~%15,6 (radar: 5 günde ~%27).",
+    "en": "On Dec 3 cybersecurity stocks surged on AI-agent security and encryption worries: PANW ~15.6% (radar: ~27% in five days)."
+   },
+   "case_for": {
+    "tr": "Güvenlik harcamaları artıyor, F5'in Zenity alımı sektördeki talebi doğruluyor.",
+    "en": "Security spending is rising and F5's Zenity buy confirms demand."
+   },
+   "case_against": {
+    "tr": "Hisse 6 ayda ikiye katladı; analistler değerleme riski diyor.",
+    "en": "The stock doubled in six months; analysts flag valuation risk."
+   },
+   "triggers": {
+    "tr": "Daha iyi: Şubat bilançosunda platform ivmesi. Daha kötü: büyüme yavaşlaması.",
+    "en": "Better: platform momentum in February. Worse: slowing growth."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Duygusal ralli ve yüksek çarpan.",
+    "en": "A sentiment rally on a high multiple."
+   },
+   "sources": [
+    {
+     "title": "TechFlow – US cybersecurity stocks surge",
+     "url": "https://techflowpost.com/en-US/newsletter/148101/us-cybersecurity-stocks-surge-panw-15pct"
+    }
+   ]
+  },
+  "DOCU": {
+   "date": "2026-12-04",
+   "kind": "rally",
+   "cause": {
+    "tr": "3 Aralık'ta güçlü Q3 sonuçları ve yükseltilen yıllık tahmin sonrası hisse ~%15 (radar, 1 gün) yükseldi.",
+    "en": "On Dec 3 strong Q3 results and a raised full-year outlook lifted the stock ~15% in a day (radar)."
+   },
+   "case_for": {
+    "tr": "Gelir +%9,6, ayarlı kâr 1,25 dolar, tahmin yükseltildi, IAM %17,4 ARR.",
+    "en": "Revenue +9.6%, adjusted EPS $1.25, guidance raised, IAM at 17.4% of ARR."
+   },
+   "case_against": {
+    "tr": "Büyüme tek haneli, Q4 marj tahmini gerileme ima ediyor; sıçrama kolay kazancı aldı.",
+    "en": "Growth is single-digit, the Q4 margin guide implies a dip, and the jump took the easy gain."
+   },
+   "triggers": {
+    "tr": "Daha iyi: IAM >%20 ARR. Daha kötü: marj düşüşünün kalıcı olması.",
+    "en": "Better: IAM >20% of ARR. Worse: the margin dip proving lasting."
+   },
+   "signal": "bullish",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Rakamlar net ve doğrulandı; değerleme belirsiz.",
+    "en": "Numbers are clear and verified; valuation is the uncertainty."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Docusign Q3 FY27 results",
+     "url": "https://finviz.com/news/429938/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr"
     }
    ]
   }
