@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "basis": "ABD + Avrupa sektör fonlarının 3 aylık ortalama getirisi",
  "sectors": [
   {
@@ -13,11 +13,11 @@
     "y1": 17.0
    },
    "eu": {
-    "m1": 1.7,
-    "m3": 16.5,
-    "y1": 14.7
+    "m1": 3.3,
+    "m3": 21.8,
+    "y1": 16.7
    },
-   "score": 12.6,
+   "score": 15.2,
    "rank": 1,
    "active": true
   },
@@ -32,11 +32,11 @@
     "y1": 14.1
    },
    "eu": {
-    "m1": 0.7,
-    "m3": 11.6,
-    "y1": 16.6
+    "m1": 0.8,
+    "m3": 15.0,
+    "y1": 17.5
    },
-   "score": 9.7,
+   "score": 11.4,
    "rank": 2,
    "active": true
   },
@@ -51,11 +51,11 @@
     "y1": -0.4
    },
    "eu": {
-    "m1": 1.7,
-    "m3": 12.2,
+    "m1": 2.0,
+    "m3": 9.9,
     "y1": 23.2
    },
-   "score": 6.7,
+   "score": 5.5,
    "rank": 3,
    "active": true
   },
@@ -70,31 +70,12 @@
     "y1": 6.3
    },
    "eu": {
-    "m1": 0.7,
-    "m3": 3.8,
-    "y1": 3.4
+    "m1": 1.0,
+    "m3": 4.0,
+    "y1": 4.2
    },
-   "score": 1.8,
+   "score": 1.9,
    "rank": 4,
-   "active": true
-  },
-  {
-   "key": "industrials",
-   "name": "Sanayi ve savunma",
-   "etf_us": "XLI",
-   "etf_eu": "EXH4.DE",
-   "us": {
-    "m1": -3.7,
-    "m3": -5.7,
-    "y1": 3.0
-   },
-   "eu": {
-    "m1": -0.4,
-    "m3": 1.0,
-    "y1": 9.7
-   },
-   "score": -2.4,
-   "rank": 5,
    "active": true
   },
   {
@@ -108,31 +89,31 @@
     "y1": 34.4
    },
    "eu": {
-    "m1": -0.4,
-    "m3": -0.4,
-    "y1": 35.6
+    "m1": 3.3,
+    "m3": -0.0,
+    "y1": 37.0
    },
-   "score": -2.8,
-   "rank": 6,
+   "score": -2.5,
+   "rank": 5,
    "active": true
   },
   {
-   "key": "communication",
-   "name": "İletişim ve medya",
-   "etf_us": "XLC",
-   "etf_eu": "EXV2.DE",
+   "key": "industrials",
+   "name": "Sanayi ve savunma",
+   "etf_us": "XLI",
+   "etf_eu": "EXH4.DE",
    "us": {
-    "m1": 1.6,
-    "m3": -2.7,
-    "y1": -6.2
+    "m1": -3.7,
+    "m3": -5.7,
+    "y1": 3.0
    },
    "eu": {
-    "m1": -0.9,
-    "m3": -4.9,
-    "y1": 12.6
+    "m1": 1.4,
+    "m3": -0.5,
+    "y1": 10.2
    },
-   "score": -3.8,
-   "rank": 7,
+   "score": -3.1,
+   "rank": 6,
    "active": true
   },
   {
@@ -146,11 +127,30 @@
     "y1": -4.8
    },
    "eu": {
-    "m1": -5.8,
-    "m3": -9.9,
-    "y1": -22.3
+    "m1": -3.7,
+    "m3": -8.7,
+    "y1": -20.7
    },
-   "score": -4.4,
+   "score": -3.7,
+   "rank": 7,
+   "active": true
+  },
+  {
+   "key": "communication",
+   "name": "İletişim ve medya",
+   "etf_us": "XLC",
+   "etf_eu": "EXV2.DE",
+   "us": {
+    "m1": 1.6,
+    "m3": -2.7,
+    "y1": -6.2
+   },
+   "eu": {
+    "m1": 0.6,
+    "m3": -5.1,
+    "y1": 12.8
+   },
+   "score": -3.9,
    "rank": 8,
    "active": true
   },
@@ -165,11 +165,11 @@
     "y1": -0.4
    },
    "eu": {
-    "m1": -6.7,
-    "m3": -11.3,
-    "y1": 12.9
+    "m1": -4.5,
+    "m3": -10.9,
+    "y1": 14.6
    },
-   "score": -7.9,
+   "score": -7.7,
    "rank": 9,
    "active": true
   },
@@ -184,31 +184,12 @@
     "y1": 10.3
    },
    "eu": {
-    "m1": -7.9,
-    "m3": -14.7,
-    "y1": 13.0
-   },
-   "score": -8.5,
-   "rank": 10,
-   "active": true
-  },
-  {
-   "key": "metals",
-   "name": "Altın ve gümüş",
-   "etf_us": "GLD",
-   "etf_eu": "4GLD.DE",
-   "us": {
-    "m1": -8.5,
+    "m1": -4.6,
     "m3": -15.2,
-    "y1": -14.0
+    "y1": 15.2
    },
-   "eu": {
-    "m1": -4.1,
-    "m3": -7.0,
-    "y1": -4.1
-   },
-   "score": -11.1,
-   "rank": 11,
+   "score": -8.8,
+   "rank": 10,
    "active": true
   },
   {
@@ -222,13 +203,32 @@
     "y1": 4.2
    },
    "eu": {
-    "m1": -9.7,
+    "m1": -5.3,
     "m3": -4.9,
-    "y1": 10.0
+    "y1": 12.3
+   },
+   "score": -11.4,
+   "rank": 11,
+   "active": false
+  },
+  {
+   "key": "metals",
+   "name": "Altın ve gümüş",
+   "etf_us": "GLD",
+   "etf_eu": "4GLD.DE",
+   "us": {
+    "m1": -8.5,
+    "m3": -15.2,
+    "y1": -14.0
+   },
+   "eu": {
+    "m1": -3.5,
+    "m3": -7.6,
+    "y1": -3.4
    },
    "score": -11.4,
    "rank": 12,
-   "active": false
+   "active": true
   }
  ]
 }
