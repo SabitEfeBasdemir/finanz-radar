@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "notes": {
   "NVDA": {
    "date": "2026-12-04",
@@ -38,38 +38,34 @@
    ]
   },
   "AVGO": {
-   "date": "2026-11-22",
-   "kind": "drop",
+   "date": "2026-12-11",
+   "kind": "rally",
    "cause": {
-    "tr": "20 Kasım'da %12,2 düşüşle 304 dolar: NVIDIA'daki hukuki haberlerin tetiklediği genel AI satışı ve Fed korkusu; şirkete özgü yeni bir haber doğrulanamadı. Ayrıca ağustosta Google'ın Marvell ve MediaTek ile çip ortaklığını genişlettiği biliniyor.",
-    "en": "Down 12.2% to $304 on Nov 20: broad AI selloff triggered by NVIDIA's legal news and Fed fears; I could not verify any new company-specific news. Separately, Google widened chip partnerships with Marvell and MediaTek in August."
+    "tr": "Broadcom 4. çeyrekte geliri %97 artışla 35,4 milyar $'a taşıdı, YZ çip geliri %245 artışla 22,3 milyar $; 2027 YZ gelir tahmini 125 milyar $'a yükseldi. Hisse 11 Aralık'ta %8,7 (radar).",
+    "en": "Broadcom grew Q4 revenue 97% to $35.4bn with AI chip revenue +245% to $22.3bn; its fiscal-2027 AI revenue forecast rose to $125bn. The stock rose 8.7% on 11 December (radar)."
    },
    "case_for": {
-    "tr": "18 Kasım'da 354 dolara çıkmıştı; düşüş piyasa kaynaklı. 9 Aralık'taki sonuçlar için beklenti 34,9 milyar dolar gelir; geçmiş benzer düşüşlerden 1 haftada 3/5, 3 ayda ortalama +%12 toparlanma görüldü.",
-    "en": "It had reached $354 on Nov 18; the fall is market-driven. Q4 results on Dec 9 are expected at $34.9B revenue; after similar past drops it rose in 3 of 5 cases over a week and averaged +12% over 3 months."
+    "tr": "Rehberlik somut sipariş görünürlüğüne dayanıyor; hisse zirvenin ~%27 altında; geçmişte benzer günlerden sonra 3 ayda ortalama +%16 (11 olayın 7'si pozitif).",
+    "en": "Guidance rests on concrete order visibility; the stock is ~27% below its high; after similar days it averaged +16% over three months (7 of 11 positive)."
    },
    "case_against": {
-    "tr": "Zirveden ~%37 aşağıda; Google'ın tedarikçi çeşitlendirmesi ve ABD'nin Çin'e yönelik çip kuralları gelir riskini artırıyor; Fed artışı büyüme hisselerine baskıyı sürdürebilir. Geçmiş toparlanma örnekleri 5 vaka ile sınırlı.",
-    "en": "About 37% below its high; Google's supplier diversification and US chip rules aimed at China raise revenue risk; a Fed hike may keep pressure on growth names. Past rebounds rest on just 5 cases."
+    "tr": "Yüksek beklentiler, müşteri yoğunlaşması ve YZ harcamalarının yavaşlama riski; Nvidia'daki hukuki gelişmeler sektör dalgalanması yaratıyor.",
+    "en": "High expectations, customer concentration and AI-capex slowdown risk; Nvidia's legal troubles add sector volatility."
    },
    "triggers": {
-    "tr": "9 Aralık sonuçları ve 2027 AI gelir rehberliği; Google TPU programı haberleri; Aralık Fed kararı.",
-    "en": "Dec 9 results and FY27 AI revenue guidance; Google TPU program news; the December Fed decision."
+    "tr": "Daha iyi: Mart'ta YZ geliri 26 milyar $ üstü. Daha kötü: büyük müşteri siparişini kısması.",
+    "en": "Better: AI revenue above $26bn in March. Worse: a large customer trimming orders."
    },
-   "signal": "watch",
-   "conviction": "low",
+   "signal": "bullish",
+   "conviction": "medium",
    "conviction_why": {
-    "tr": "Düşüşün şirkete özgü nedeni doğrulanamadı; geçmiş örnekler az.",
-    "en": "No company-specific cause verified; few historical cases."
+    "tr": "Sonuçlar doğrulandı; belirsizlik YZ yatırım hızı.",
+    "en": "Results are verified; the uncertainty is the pace of AI capex."
    },
    "sources": [
     {
-     "title": "Trefis – What just happened to Broadcom stock",
-     "url": "https://www.trefis.com/stock/avgo/articles/623354/what-just-happened-to-broadcom-stock/2026-11-06"
-    },
-    {
-     "title": "Invezz – Broadcom falls on Marvell's Google AI chip deal",
-     "url": "https://invezz.com/news/2026/08/19/broadcom-stock-falls-on-marvells-google-ai-chip-deal-whats-worrying-investors/"
+     "title": "StockAnalysis – Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+     "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
     }
    ]
   },
@@ -882,6 +878,278 @@
     {
      "title": "Finviz – Docusign Q3 FY27 results",
      "url": "https://finviz.com/news/429938/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr"
+    }
+   ]
+  },
+  "BHF": {
+   "date": "2026-12-11",
+   "kind": "drop",
+   "cause": {
+    "tr": "Aquarian ile 4,1 milyar $'lık satış 7 Aralık'ta iptal edildi (hisse -%18), 10 Aralık'ta hayat sigortacıları topluca satıldı (radar: 1 günde -%15,9; 5 günde -%38,7). Neden kısmen şirkete özgü, kısmen sektörel.",
+    "en": "The $4.1bn Aquarian sale was scrapped on 7 December (stock -18%), then life insurers sold off together on 10 December (radar: -15.9% in a day, -38.7% in five). The cause is partly company-specific, partly sector-wide."
+   },
+   "case_for": {
+    "tr": "Satış fiyatı 70 $ idi; hisse ~27 $ ile bunun çok altında. Şirket yeni alıcı aramayı sürdürüyor; Aquarian'a karşı 225,5 milyon $ fesih bedeli talebi mümkün.",
+    "en": "The deal price was $70 and the stock sits at ~$27, far below. The company says it keeps pursuing a sale; a $225.5m termination fee claim against Aquarian is possible."
+   },
+   "case_against": {
+    "tr": "Satış bir kez çöktü ve sektör satışının nedeni belirsiz; yeni alıcı bulunmazsa fiyat dayanağı kalmaz. Radar'a göre hisse 1 ayda ~%41 düşmüş ve dibe yakın.",
+    "en": "The sale collapsed once and the sector sell-off has no confirmed cause; without a new buyer there is no price anchor. The radar shows ~-41% in a month and the stock at its low."
+   },
+   "triggers": {
+    "tr": "Daha iyi: yeni alıcı veya parçalı satış. Daha kötü: derecelendirme indirimi, sermaye ihtiyacı.",
+    "en": "Better: a new buyer or split sale. Worse: a rating cut, a capital need."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Hem şirkete özgü hem sektörel baskı ve sonuç belirsiz; benzer geçmiş hareketlerin yalnızca 1 örneği var.",
+    "en": "Company-specific and sector-wide pressure together, and the outcome is open; history offers just one comparable case."
+   },
+   "sources": [
+    {
+     "title": "Insurance Business – Brighthouse scraps $4.1bn Aquarian sale",
+     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/brighthouse-scraps-4-1bn-aquarian-sale-as-buyers-financing-falls-short-600187.aspx"
+    },
+    {
+     "title": "TIKR – Life insurers sell off together",
+     "url": "https://www.tikr.com/blog/metlife-sinks-8-brighthouse-down-12-as-life-insurers-sell-off-together"
+    }
+   ]
+  },
+  "GME": {
+   "date": "2026-12-11",
+   "kind": "drop",
+   "cause": {
+    "tr": "GameStop SEC'e verdiği bildirimde 600 milyona kadar yeni A sınıfı hisse satmayı değerlendirdiğini ve olası bir eBay alımı için nakit istediğini açıkladı (tek kaynak: Fast Company). Hisse 1 günde -%17,6.",
+    "en": "GameStop disclosed to the SEC that it is considering up to 600m new Class A shares, wanting cash for a possible eBay acquisition (single source: Fast Company). The stock fell 17.6% in a day."
+   },
+   "case_for": {
+    "tr": "Fiyat, seyrelme korkusuyla aşırı tepki vermiş olabilir; geçmişte benzer günlerden sonra 1 ayda ortalama +%14,9 (2 olay).",
+    "en": "The price may have overreacted to dilution fears; after similar days the stock averaged +14.9% a month later (2 cases)."
+   },
+   "case_against": {
+    "tr": "600 milyon hisse çok büyük bir seyreltme ve eBay satın alması riskli; Haziran 2025'teki borç ihracı duyurusunda hisse ~%20 düşmüştü.",
+    "en": "600m shares is huge dilution and an eBay purchase is risky; the June 2025 debt-offering announcement cost the stock ~20%."
+   },
+   "triggers": {
+    "tr": "Daha iyi: ihracın küçülmesi. Daha kötü: tam ihraç ve eBay'in reddetmesi.",
+    "en": "Better: a smaller issue. Worse: the full issue and eBay rejecting."
+   },
+   "signal": "bearish",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Tek kaynak ve kesin tutar yok.",
+    "en": "One source and no final size."
+   },
+   "sources": [
+    {
+     "title": "Fast Company – GME stock down today",
+     "url": "https://fastcompany.com/91656981/gme-stock-down-today-why-gamestop-investors-are-rattled"
+    }
+   ]
+  },
+  "RH": {
+   "date": "2026-12-11",
+   "kind": "drop",
+   "cause": {
+    "tr": "RH 10 Aralık'ta zarar açıkladı, yıllık gelir hedefini %5,5–7,0'dan %2,7–3,2'ye indirdi; CEO konutta 'ani ve sert düşüş' uyardı (radar: 1 günde -%22,6; 1 ayda -%52,6).",
+    "en": "RH reported a loss on 10 December, cut full-year revenue growth guidance from 5.5–7.0% to 2.7–3.2% and the CEO warned of a 'sharp and sudden downturn' in housing (radar: -22.6% in a day, -52.6% in a month)."
+   },
+   "case_for": {
+    "tr": "Hisse zirvenin ~%72 altında; maliyet kesintileri (2027'de galeri açılış maliyeti 45'ten 18 milyon $'a) marjı korur ve geçmişte benzer günlerden sonra 1 ayda ortalama +%20 (2 olay).",
+    "en": "The stock is ~72% below its high; cost cuts (gallery opening costs from $45m to $18m in 2027) protect margins, and after similar days it averaged +20% a month later (2 cases)."
+   },
+   "case_against": {
+    "tr": "Rehberlik art arda kesildi, ipotek faizleri Fed artışlarıyla yükseliyor ve borç yükü ağır; yönetim konut toparlanması olmadan plan yapıyor.",
+    "en": "Guidance was cut repeatedly, mortgage rates rise with the Fed and debt is heavy; management plans without a housing recovery."
+   },
+   "triggers": {
+    "tr": "Daha iyi: ipotek faizlerinde düşüş. Daha kötü: üçüncü rehberlik indirimi.",
+    "en": "Better: lower mortgage rates. Worse: a third guidance cut."
+   },
+   "signal": "bearish",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Sorun şirkete özgü değil makro konut döngüsü; en büyük belirsizlik sert tepki yükselişi ihtimali.",
+    "en": "The problem is the macro housing cycle, not just the company; the biggest uncertainty is a sharp relief rally."
+   },
+   "sources": [
+    {
+     "title": "247WallSt – RH stock plunges as Friedman warns of a 'sharp and sudden downturn'",
+     "url": "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/"
+    },
+    {
+     "title": "MarketBeat – RH Q3 call highlights",
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-rh-q3-earnings-call-highlights-2026-12-10/"
+    }
+   ]
+  },
+  "PFG": {
+   "date": "2026-12-11",
+   "kind": "drop",
+   "cause": {
+    "tr": "Principal Financial 2 Aralık'tan beri şüpheli faaliyet nedeniyle tüm sistemlerini kapattı; 7 milyondan fazla 401(k) katılımcısı hesaplarına giremiyor ve geri dönüş tarihi yok. Hisse 10–11 Aralık'ta ~%7–9 düştü (radar: -%8,6). Sınıf davası açıldı.",
+    "en": "Principal Financial took all systems offline over suspicious activity on 2 December; more than 7m 401(k) participants cannot log in and there is no restoration date. The stock fell ~7–9% on 10–11 December (radar: -8.6%). A class action has been filed."
+   },
+   "case_for": {
+    "tr": "Şirket müşteri verisi veya hesaplarının etkilendiğine dair kanıt bulmadığını söylüyor; kesinti bitince etki sınırlı kalabilir.",
+    "en": "The company says it found no evidence customer data or accounts were affected; once the outage ends the impact may be limited."
+   },
+   "case_against": {
+    "tr": "Süre uzuyor, sınıf davası ve itibar kaybı (işveren planları kaybı) riski var; kök neden açıklanmadı.",
+    "en": "The outage drags on, with class-action and reputation risk (employers moving plans); the root cause is undisclosed."
+   },
+   "triggers": {
+    "tr": "Daha iyi: sistemlerin geri gelmesi ve veri sızıntısı olmadığının doğrulanması. Daha kötü: veri ihlali, plan kaybı.",
+    "en": "Better: systems restored and no data breach confirmed. Worse: a data breach, lost plans."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Kök neden ve süre belli değil.",
+    "en": "The root cause and duration are unknown."
+   },
+   "sources": [
+    {
+     "title": "StockAnalysis – Principal takes systems offline over suspicious activity",
+     "url": "https://stockanalysis.com/news/principal-takes-systems-offline-suspicious-activity/"
+    },
+    {
+     "title": "Insurance Business – 401(k) cyberattack locks millions out of Principal accounts",
+     "url": "https://www.insurancebusinessmag.com/us/news/benefits/401k-cyberattack-locks-millions-out-of-principal-financial-accounts-600838.aspx"
+    }
+   ]
+  },
+  "PRU": {
+   "date": "2026-12-11",
+   "kind": "drop",
+   "cause": {
+    "tr": "10 Aralık'ta Fed artışının ertesi günü hayat sigortacıları topluca satıldı (MetLife -%8, Prudential ~-%7); şirkete özgü haber yok, yorumcular özel varlık/kredi endişesini düşünüyor (doğrulanmadı). Radar: 5 günde -%11,1.",
+    "en": "On 10 December, the day after the Fed hike, life insurers sold off together (MetLife -8%, Prudential ~-7%); there was no company-specific news and commentators point to private-asset/credit worries (unconfirmed). Radar: -11.1% in five days."
+   },
+   "case_for": {
+    "tr": "Yükselen faiz sigortacıların yatırım getirisini ve temettüyü destekler; Prudential ~%5 temettü getirisi sunuyor ve düşüş sektörel.",
+    "en": "Higher rates support insurers' investment income and dividends; Prudential yields nearly 5% and the fall is sector-wide."
+   },
+   "case_against": {
+    "tr": "Nedeni belirsiz bir sektör satışı sürebilir; özel kredi kayıpları gerçekse bilançolar baskı görür.",
+    "en": "A sell-off with an unclear cause can persist; if private-credit losses are real, balance sheets come under pressure."
+   },
+   "triggers": {
+    "tr": "Daha iyi: sektör genelinde toparlanma ve kredi kayıp verisinin temiz çıkması. Daha kötü: büyük bir sigortacıdan zarar bildirimi.",
+    "en": "Better: a sector rebound and clean credit-loss data. Worse: a loss disclosure from a large insurer."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Neden doğrulanmadı.",
+    "en": "The cause is unconfirmed."
+   },
+   "sources": [
+    {
+     "title": "TIKR – MetLife sinks 8%, Brighthouse down 12% as life insurers sell off together",
+     "url": "https://www.tikr.com/blog/metlife-sinks-8-brighthouse-down-12-as-life-insurers-sell-off-together"
+    }
+   ]
+  },
+  "MRO.L": {
+   "date": "2026-12-11",
+   "kind": "rally",
+   "cause": {
+    "tr": "Advent ve Bain'in 705,4 peni/hisse (~8,8 milyar sterlin) teklifi 9 Aralık'ta duyuruldu; hisse 5 günde %28,6 yükseldi (684 peni).",
+    "en": "Advent and Bain's 705.4p-a-share (~£8.8bn) proposal was announced on 9 December; the stock rose 28.6% in five days (684p)."
+   },
+   "case_for": {
+    "tr": "Yönetim kurulu fiyatı tavsiye etmeye 'meyilli'; kesin teklif gelirse ~%3 daha yukarısı var ve rakip teklif mümkün.",
+    "en": "The board is 'minded to recommend' the price; a firm offer leaves ~3% more upside and a rival bid is possible."
+   },
+   "case_against": {
+    "tr": "Teklif bağlayıcı değil; çekilirse hisse ~537 peni (-%21) seviyesine dönebilir. Fiyat zaten tekliften ~%3 geride.",
+    "en": "The proposal is not binding; if withdrawn the shares could return to ~537p (-21%). The price already sits ~3% below the offer."
+   },
+   "triggers": {
+    "tr": "Daha iyi: 6 Ocak'a kadar kesin teklif. Daha kötü: çekilme duyurusu.",
+    "en": "Better: a firm offer by 6 January. Worse: a walk-away."
+   },
+   "signal": "watch",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Fiyat teklifi büyük ölçüde yansıtıyor; belirsizlik bağlayıcı olmaması.",
+    "en": "The price largely reflects the offer; the uncertainty is that it is not binding."
+   },
+   "sources": [
+    {
+     "title": "AJ Bell – Melrose shares leap on £8.8bn takeover bid",
+     "url": "https://www.ajbell.co.uk/news/articles/melrose-industries-shares-leap-receives-gbp88-billion-takeover-bid"
+    }
+   ]
+  },
+  "DAL": {
+   "date": "2026-12-11",
+   "kind": "rally",
+   "cause": {
+    "tr": "11 Aralık'ta Brent ve WTI %5'ten fazla düşünce (Orta Doğu gerginliğinin azalması) Delta ~%7, United ~%10, American ~%10 yükseldi; yakıt Delta'nın giderlerinin ~dörtte biri.",
+    "en": "On 11 December Brent and WTI fell more than 5% (easing Middle East tensions) and Delta rose ~7%, United ~10% and American ~10%; fuel is ~a quarter of Delta's costs."
+   },
+   "case_for": {
+    "tr": "Petrol düşük kalırsa 2027 marjları iyileşir; Delta geçmişte benzer sert günlerden sonra 3 ayda ortalama +%9,6 (16 olayın 12'si pozitif).",
+    "en": "If oil stays low 2027 margins improve; after similar sharp days Delta averaged +9.6% over three months (12 of 16 positive)."
+   },
+   "case_against": {
+    "tr": "Tek günlük petrol düşüşü; 8 Aralık'ta bir sektör raporu 2027'de küresel havayolu kârında sert düşüş uyardı ve Houthi saldırıları sürüyor.",
+    "en": "One day of lower oil; an industry report warned on 8 December of a plunge in 2027 airline profits and Houthi attacks continue."
+   },
+   "triggers": {
+    "tr": "Daha iyi: Brent'in 85 $ altında kalması. Daha kötü: Körfez'de yeni saldırı.",
+    "en": "Better: Brent holding below $85. Worse: a new Gulf attack."
+   },
+   "signal": "watch",
+   "conviction": "low",
+   "conviction_why": {
+    "tr": "Hareket tek günlük petrol düşüşüne dayanıyor.",
+    "en": "The move rests on one day of lower oil."
+   },
+   "sources": [
+    {
+     "title": "TIKR – Delta soars 7% as oil falls to four-month lows",
+     "url": "https://www.tikr.com/blog/delta-soars-7-as-oil-falls-to-four-month-lows-on-easing-middle-east-tensions"
+    },
+    {
+     "title": "Finviz – US airline shares rise as Brent and WTI fall more than 5%",
+     "url": "https://finviz.com/news/432722/us-airline-shares-rise-as-brent-and-wti-crude-prices-fall-more-than-5-amid-middle-east-developments"
+    }
+   ]
+  },
+  "AVAV": {
+   "date": "2026-12-11",
+   "kind": "rally",
+   "cause": {
+    "tr": "AeroVironment 8 Aralık'ta rekor 2. çeyrek (gelir 549,5 milyon $, +%16; sipariş stoku 2 milyar $, +%80) açıkladı ve yıllık hedefi yükseltti; hisse 5 günde %30,5.",
+    "en": "AeroVironment posted a record Q2 on 8 December (revenue $549.5m, +16%; backlog $2bn, +80%) and raised guidance; the stock rose 30.5% in five days."
+   },
+   "case_for": {
+    "tr": "Sipariş stoku yıllık gelirin ~%90'ına denk ve kazanç beklentiyi (0,89 $ / 0,46 $) aştı; hisse zirvenin hâlâ ~%65 altında.",
+    "en": "Backlog equals ~90% of annual revenue and EPS beat consensus ($0.89 vs $0.46); the stock is still ~65% below its high."
+   },
+   "case_against": {
+    "tr": "Serbest nakit akışı -99 milyon $ ve yıl boyunca eksi; geçmişte benzer 5 günlük yükselişlerden sonra 1 ayda ortalama -%9,9 (7 olayın 2'si pozitif).",
+    "en": "Free cash flow was -$99m and stays negative this year; after similar five-day rises it averaged -9.9% a month later (2 of 7 positive)."
+   },
+   "triggers": {
+    "tr": "Daha iyi: nakit akışının pozitife dönmesi. Daha kötü: sipariş stokunun gelire çevrilememesi.",
+    "en": "Better: cash flow turning positive. Worse: backlog not converting to revenue."
+   },
+   "signal": "bullish",
+   "conviction": "medium",
+   "conviction_why": {
+    "tr": "Sonuçlar doğrulandı; kısa vadede geri çekilme ihtimali, 12 ay için sipariş stoku destekleyici.",
+    "en": "Results are verified; a short-term pullback is likely, but backlog supports the 12-month view."
+   },
+   "sources": [
+    {
+     "title": "GovConWire – AeroVironment reports $550M Q2 FY27 revenue, raised guidance",
+     "url": "https://www.govconwire.com/articles/aerovironment-q2-fiscal-2027-record-revenue-raised-guidance-macquarie"
     }
    ]
   }

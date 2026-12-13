@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "notes": {
   "PFE": {
    "date": "2026-11-18",
@@ -132,23 +132,23 @@
    ]
   },
   "AMTM": {
-   "date": "2026-12-05",
+   "date": "2026-12-13",
    "text": {
-    "tr": "Amentum, NASA ve savunma/uzay işlerinde sözleşme alıyor: Ağustos 2026'da NASA Langley için 974 milyon dolarlık bakım-operasyon sözleşmesi ve Ağustos 2025'te ~4 milyar dolar tavanlı 10 yıllık Space Force menzil sözleşmesi doğrulandı. Aralık haftasındaki sözleşme haberini doğrulayamadım.",
-    "en": "Amentum keeps landing NASA and defence/space work: a $974M NASA Langley contract (Aug 2026) and a 10-year Space Force range contract with a ~$4B ceiling (Aug 2025) are verified. I could not verify a specific December-week contract."
+    "tr": "Amentum 8 Aralık'ta ABD Donanması'nın NITE II eğitim ortamı sözleşmesini kazandığını duyurdu: 1 yıllık başlangıç + opsiyonlarla 5 yıla kadar, potansiyel değer ~700 milyon $. Kamu verisine göre şu an bağlanan tutar ~136 milyon $, opsiyonlar tamamen kullanılırsa ~708 milyon $.",
+    "en": "On 8 December Amentum announced the US Navy NITE II training-environment contract: one initial year plus options up to five years, potential value ~$700m. Public data shows ~$136m currently obligated, ~$708m if all options are exercised."
    },
    "precedent": {
-    "tr": "Yakın bir emsal doğrulayamadım. Ana risk: hükümet sözleşmelerinde marjlar düşük ve ödül tavanı gerçek gelir değil.",
-    "en": "No close precedent verified. Key risk: thin government-services margins, and award ceilings are not revenue."
+    "tr": "Öncülü NITE, 2020'de Alion'a verilen ~896 milyon $'lık 5 yıllık bir görev emriydi (Amentum'un devraldığı iş). Ana risk: tavan tutar gerçek gelir değil, kamu hizmeti marjları düşük.",
+    "en": "Its predecessor NITE was a ~$896m five-year task order awarded to Alion in 2020. Key risk: the ceiling is not revenue and government-services margins are thin."
    },
    "sources": [
     {
-     "title": "Morningstar – Amentum gets $974M NASA Langley contract",
-     "url": "https://www.morningstar.com/news/dow-jones/202608206924/amentum-gets-974-million-nasa-langley-contract"
+     "title": "GovConWire – Amentum to boost Navy readiness under $700M contract",
+     "url": "https://www.govconwire.com/articles/amentum-700m-navy-nite-ii-training-contract"
     },
     {
-     "title": "Nasdaq – Amentum awarded $4B Space Force range contract",
-     "url": "https://www.nasdaq.com/articles/amentum-awarded-4-bln-10-year-space-force-range-contract-ussf"
+     "title": "Virginia Business – Amentum awarded $700M Navy contract",
+     "url": "https://virginiabusiness.com/amentum-awarded-700m-navy-contract/"
     }
    ]
   },
@@ -194,48 +194,6 @@
     }
    ]
   },
-  "ACHC": {
-   "date": "2026-11-05",
-   "text": {
-    "tr": "Acadia'nın 3. çeyrek ayarlı hisse başı kârı 0,60 dolar (beklenti 0,46), geliri 895,3 milyon dolar (beklenti +%3). Ancak analistler beklenti aşımını destekleyici ödemeler ve zayıflayan ticari sigorta karışımıyla ilişkilendiriyor. Hisse son bir yılda ~%68 düşmüştü, son ayda +%18,6.",
-    "en": "Acadia's Q3 adjusted EPS was $0.60 (vs $0.46) and revenue $895.3M (3% above estimates). Analysts tie the beat to supplemental payments and a weaker commercial mix. The stock had fallen ~68% over the past year and is up 18.6% over the last month."
-   },
-   "precedent": {
-    "tr": "Aynı dönemde Acadia 179 milyon dolarlık yatırımcı davası uzlaşmasını (Nisan 2026) ve eski CEO'nun geri dönüşünü yaşadı. Yakın bir toparlanma emsali doğrulayamadım. Ana risk: hukuki soruşturmalar ve ödeme kalitesi.",
-    "en": "Acadia also had a $179M investor class settlement (April 2026) and the reinstatement of its former CEO. I could not verify a close recovery precedent. Key risk: legal exposure and earnings quality."
-   },
-   "sources": [
-    {
-     "title": "Finviz – Acadia beats big, raises guidance",
-     "url": "https://finviz.com/news/417355/acadia-healthcare-beats-big-and-raises-guidance-again-but-a-florida-windfall-and-weak-commercial-mix-temper-the-quality-of-the-quarter"
-    },
-    {
-     "title": "Bloomberg Law – $179M investor deal",
-     "url": "https://news.bloomberglaw.com/securities-law/acadias-179-million-investor-class-deal-gets-court-sendoff"
-    }
-   ]
-  },
-  "PENG": {
-   "date": "2026-06-03",
-   "text": {
-    "tr": "Penguin Solutions, yapay zekâ altyapısını CDW kanalıyla satma anlaşması (Mayıs 2025) yaptı ve 2026 Dell Küresel İttifak AI Ortağı ödülünü aldı. Yeni SSD ürününü ve fiyat etkisini doğrulayamadım; hisse son 3 ayda ~%15 düşük.",
-    "en": "Penguin Solutions signed a CDW channel agreement for its AI infrastructure (May 2025) and won Dell's 2026 Global Alliances AI Partner of the Year. I could not verify the new SSD launch or its price effect; the stock is ~15% lower over three months."
-   },
-   "precedent": {
-    "tr": "Doğrulanmış yakın bir emsal yok. Ana risk: kanal anlaşmaları ciro garantisi vermez; hisse yapay zekâ donanım döngüsüne duyarlı.",
-    "en": "No verified close precedent. Key risk: channel deals do not guarantee revenue, and the stock is sensitive to the AI-hardware cycle."
-   },
-   "sources": [
-    {
-     "title": "Penguin Solutions – CDW agreement",
-     "url": "https://ir.penguinsolutions.com/news/news-details/2025/Penguin-Solutions-Signs-Agreement-with-CDW-Expanding-Customer-Reach-for-AI-Infrastructure-Offerings/default.aspx"
-    },
-    {
-     "title": "Business Wire – Dell partner award",
-     "url": "https://www.businesswire.com/news/home/20260603497947/en/Penguin"
-    }
-   ]
-  },
   "WT": {
    "date": "2026-12-04",
    "text": {
@@ -254,6 +212,120 @@
     {
      "title": "SEC – Cboe BZX filing (WisdomTree Bitcoin Fund)",
      "url": "https://www.sec.gov/files/rules/sro/cboebzx/2025/34-104454.pdf"
+    }
+   ]
+  },
+  "UPBD": {
+   "date": "2026-12-13",
+   "text": {
+    "tr": "Upbound (Rent-A-Center, Acima, Brigit) 29 Ekim'daki 3. çeyrekte gelirini %1,6 düşük (1,146 milyar $) ama GAAP net kârını 13,2'den 34,3 milyon $'a çıkardı; yıllık hisse başı kazanç tahmininin orta noktası yükseldi, gelir tahmini ise art arda üçüncü kez kırpıldı. 10 Aralık'ta 0,39 $'lık çeyreklik temettü duyurdu; hisse 3 ayda ~%74 yükseldi.",
+    "en": "In its 29 October Q3, Upbound (Rent-A-Center, Acima, Brigit) reported revenue down 1.6% ($1.146bn) but GAAP net income up from $13.2m to $34.3m; the EPS guidance midpoint rose while revenue guidance was trimmed for the third time in a row. On 10 December it declared a $0.39 quarterly dividend; the stock is up ~74% in three months."
+   },
+   "precedent": {
+    "tr": "Yakın bir emsal doğrulayamadım. Ana risk: Acima'nın kiralama hacmi daralıyor ve hisse çok hızlı yükseldi.",
+    "en": "No close precedent verified. Key risk: Acima's lease volume is shrinking and the stock rose very fast."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Upbound beats on profit and cash but Acima's shrinking volume keeps revenue under pressure",
+     "url": "https://finviz.com/news/411892/upbound-beats-on-profit-and-cash-but-acimas-shrinking-volume-keeps-the-revenue-story-under-pressure"
+    },
+    {
+     "title": "Quartr – Upbound Q3 2026 earnings summary",
+     "url": "https://quartr.com/events/upbound-group-inc-upbd-q3-2026_3PwFbqGd"
+    }
+   ]
+  },
+  "CHWY": {
+   "date": "2026-12-13",
+   "text": {
+    "tr": "Chewy 9 Aralık'ta 3. çeyrek satışlarını %8,3 artışla 3,375 milyar $'a taşıdı, yıllık satış hedefini 13,56–13,59 milyar $'a yükseltti ve 1,25 milyar $'lık yeni geri alım yetkisi verdi (çeyrekte 200 milyon $'a 10,3 milyon hisse geri alındı).",
+    "en": "On 9 December Chewy grew Q3 sales 8.3% to $3.375bn, raised full-year sales guidance to $13.56–13.59bn and added a $1.25bn buyback authorisation (10.3m shares were repurchased for $200m in the quarter)."
+   },
+   "precedent": {
+    "tr": "Yakın bir emsal doğrulayamadım. Ana risk: hisse 5 günde %32 yükseldi ve 4. çeyrek satış hedefi beklentinin altında.",
+    "en": "No close precedent verified. Key risk: the stock rose 32% in five days and the Q4 sales guide is below consensus."
+   },
+   "sources": [
+    {
+     "title": "StockAnalysis – Chewy raises full-year outlook as Q3 sales grow 8.3%",
+     "url": "https://stockanalysis.com/news/chwy-q3-fy2026-earnings-raises-outlook"
+    }
+   ]
+  },
+  "CHYM": {
+   "date": "2026-12-13",
+   "text": {
+    "tr": "Chime 4 Kasım'daki 3. çeyrekte geliri %32 artışla 718 milyon $'a taşıdı (aktif üye 10,9 milyon, +%20), üçüncü ardışık GAAP kârı açıkladı (43,7 milyon $) ve yıllık gelir hedefini 2,792–2,802 milyar $'a yükseltti. Stride Bank alımının 2027'nin ilk yarısında kapanması bekleniyor.",
+    "en": "In its 4 November Q3, Chime grew revenue 32% to $718m (active members 10.9m, +20%), posted a third straight GAAP profit ($43.7m) and raised full-year revenue guidance to $2.792–2.802bn. The Stride Bank acquisition is expected to close in H1 2027."
+   },
+   "precedent": {
+    "tr": "Yakın bir emsal doğrulayamadım. Ana risk: değerleme (satışlara göre pahalı) ve kredi kayıpları (MyPay/Instant Loans büyüyor).",
+    "en": "No close precedent verified. Key risk: valuation (richly priced on sales) and credit losses as MyPay/Instant Loans grow."
+   },
+   "sources": [
+    {
+     "title": "Chime – Reports third quarter 2026 financial results",
+     "url": "https://www.chime.com/newsroom/chime-reports-third-quarter-2026-financial-results/"
+    },
+    {
+     "title": "American Banker – Chime raises revenue forecast after Q3",
+     "url": "https://www.americanbanker.com/news/chime-raises-revenue-forecast-after-q3-earnings-report"
+    }
+   ]
+  },
+  "KMT": {
+   "date": "2026-12-13",
+   "text": {
+    "tr": "Kennametal 9 Aralık'ta Uganda'daki KI3R Minerals ile çok yıllı tungsten konsantre alım anlaşması imzaladı; hacim ve değer açıklanmadı. Bir analiz tam kapasitede ~120 ton'un ABD'nin 2025 ithalatının ~%7'sine denk geleceğini tahmin ediyor (kendi tahmini).",
+    "en": "On 9 December Kennametal signed a multi-year tungsten concentrate offtake with KI3R Minerals in Uganda; volume and value were undisclosed. One analysis estimates ~120 tonnes at full capacity would equal ~7% of 2025 US imports (its own estimate)."
+   },
+   "precedent": {
+    "tr": "Yakın bir emsal doğrulayamadım. Ana risk: madenler henüz üretimde değil, rafineri ~3 yıl uzakta ve hisse 3 ayda -%16,8.",
+    "en": "No close precedent verified. Key risk: the mines are not producing yet, the refinery is ~3 years away, and the stock is -16.8% over three months."
+   },
+   "sources": [
+    {
+     "title": "Northern Miner – Kennametal signs Uganda tungsten supply deal",
+     "url": "https://www.northernminer.com/news/kennametal-signs-uganda-tungsten-supply-deal/1003903391/"
+    }
+   ]
+  },
+  "BKE": {
+   "date": "2026-12-13",
+   "text": {
+    "tr": "Buckle yönetim kurulu 7 Aralık'ta 2,50 $'lık özel nakit temettü ve 0,35 $'lık çeyreklik temettü onayladı (toplam 2,85 $, kayıt 15 Ocak 2027, ödeme 29 Ocak). Özel temettü, ~37 €'luk hissede yaklaşık %7'ye denk geliyor.",
+    "en": "Buckle's board approved on 7 December a $2.50 special cash dividend plus a $0.35 quarterly dividend ($2.85 total, record 15 January 2027, payable 29 January). The special dividend is roughly 7% of the ~€37 share price."
+   },
+   "precedent": {
+    "tr": "Özel temettü Aralık 2024'te de 2,50 $, Aralık 2025'te 3,00 $ idi; yani her yıl tekrarlanan bir uygulama, büyüme sinyali değil. Ana risk: hisse 1 ayda -%9,8.",
+    "en": "The special dividend was also $2.50 in December 2024 and $3.00 in December 2025: a yearly habit, not a growth signal. Key risk: the stock is -9.8% over one month."
+   },
+   "sources": [
+    {
+     "title": "Finviz – The Buckle announces a $2.50 special cash dividend",
+     "url": "https://finviz.com/news/430997/the-buckle-inc-announces-a-250-per-share-special-cash-dividend-and-a-035-per-share-quarterly-dividend"
+    },
+    {
+     "title": "SEC – Buckle 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000885245/000088524526000045/bke20261288-kdivex.htm"
+    }
+   ]
+  },
+  "KTOS": {
+   "date": "2026-12-13",
+   "text": {
+    "tr": "Kratos 10–11 Aralık'ta adı açıklanmayan bir hava savunma programı için yaklaşık 70 milyon $'lık tek kaynaklı donanım üretim sözleşmesi aldığını duyurdu; Temmuz 2026'da benzer bir ~36 milyon $'lık sözleşme de vardı. Hisse 3 ayda -%31,9.",
+    "en": "On 10–11 December Kratos announced a ~$70m single-award production contract for hardware on an undisclosed air-defence programme; a similar ~$36m award came in July 2026. The stock is -31.9% over three months."
+   },
+   "precedent": {
+    "tr": "Yakın bir emsal doğrulayamadım. Cathie Wood'un alımına dair haber başlıkta var ama onu doğrulayamadım. Ana risk: sözleşme tutarları küçük, program adı gizli ve hisse yüksek değerlemeli.",
+    "en": "No close precedent verified. A headline mentions Cathie Wood buying, which I could not verify. Key risk: the awards are small, the programme is undisclosed and the valuation is high."
+   },
+   "sources": [
+    {
+     "title": "The Defense Post – Kratos to build hardware for undisclosed air defense program in $70M deal",
+     "url": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program/"
     }
    ]
   }
