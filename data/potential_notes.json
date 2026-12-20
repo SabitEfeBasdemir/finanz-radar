@@ -1,52 +1,6 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "notes": {
-  "PFE": {
-   "date": "2026-11-18",
-   "text": {
-    "tr": "Pfizer, Çinli Starna'dan üç klinik öncesi in vivo CAR-T programının Büyük Çin dışı haklarını lisansladı: 330 milyon dolar peşin, 2,3 milyar dolara kadar kilometre taşı ve royalti. Tutar Pfizer ölçeğinde küçük; amaç otoimmün hastalıklarda yeni bir platforma girmek.",
-    "en": "Pfizer licensed ex-Greater China rights to three preclinical in vivo CAR-T programs from China's Starna: $330M upfront, up to $2.3B in milestones plus royalties. The sum is small for Pfizer; the aim is a new platform in autoimmune disease."
-   },
-   "precedent": {
-    "tr": "Lilly 2026'da Orna (2,4 milyara kadar) ve Kelonia'yı (7 milyara kadar) aldı; bu satın alımların sonrasında büyüme verisi yok, bu yüzden getiri emsali doğrulanamadı. 2023'te Seagen'i alan Pfizer'da duyuru gününde Seagen %14,5 yükseldi. Ana risk: programlar klinik öncesi, gelir yıllar uzakta.",
-    "en": "Lilly bought Orna (up to $2.4B) and Kelonia (up to $7B) in 2026; no post-deal growth data exist yet, so no return precedent could be verified. When Pfizer bought Seagen in 2023, Seagen rose 14.5% on the day. Key risk: the programs are preclinical and revenue is years away."
-   },
-   "sources": [
-    {
-     "title": "Fierce Biotech – Pfizer enters in vivo CAR-T space",
-     "url": "https://www.fiercebiotech.com/biotech/pfizer-enters-vivo-car-t-space-3-program-26b-deal-chinas-starna"
-    },
-    {
-     "title": "BioCentury – Lilly's Orna deal",
-     "url": "https://biocentury.com/article/658369/lilly-s-orna-deal-marks-fifth-takeout-of-an-in-vivo-car-t-play-in-two-years"
-    },
-    {
-     "title": "CNBC – Pfizer–Seagen",
-     "url": "https://www.cnbc.com/2023/03/13/pfizer-inks-43-billion-seagen-deal-to-boost-cancer-portfolio.html"
-    }
-   ]
-  },
-  "ELAN": {
-   "date": "2026-11-19",
-   "text": {
-    "tr": "Elanco ilk kez 600 milyon dolara kadar hisse geri alımı onayladı; net kaldıraç 3,0x altına indi. Program, 9 aylık serbest nakit akışının (362 milyon dolar) ~1,7 katı ve piyasa değerinin kabaca %4,5'i. Bilgiler ikincil kaynaklara dayanıyor.",
-    "en": "Elanco authorized its first buyback of up to $600M after net leverage fell below 3.0x. It is ~1.7x nine-month free cash flow ($362M) and roughly 4.5% of shares at recent prices. Details rely on secondary sources."
-   },
-   "precedent": {
-    "tr": "Doğrulanmış yakın bir emsal bulunamadı. Ana risk: tutar bir tavan; şirket tamamını harcamak zorunda değil ve borç yükü hâlâ var.",
-    "en": "No close precedent could be verified. Key risk: the amount is a ceiling, not a commitment, and debt remains."
-   },
-   "sources": [
-    {
-     "title": "Investors Hangout – Elanco's $600M buyback",
-     "url": "https://investorshangout.com/elancos-600-million-buyback-signals-a-new-chapter-543408-/"
-    },
-    {
-     "title": "Goldesel – Elanco Aktienrückkauf",
-     "url": "https://goldesel.de/aktien/news/elanco-animal-health-aktie-verwaltungsrat-genehmigt-aktienruckkauf-uber-bis-zu-600-mio-us-dollar"
-    }
-   ]
-  },
   "F": {
    "date": "2026-11-20",
    "text": {
@@ -313,19 +267,132 @@
    ]
   },
   "KTOS": {
-   "date": "2026-12-13",
+   "date": "2026-12-10",
    "text": {
-    "tr": "Kratos 10–11 Aralık'ta adı açıklanmayan bir hava savunma programı için yaklaşık 70 milyon $'lık tek kaynaklı donanım üretim sözleşmesi aldığını duyurdu; Temmuz 2026'da benzer bir ~36 milyon $'lık sözleşme de vardı. Hisse 3 ayda -%31,9.",
-    "en": "On 10–11 December Kratos announced a ~$70m single-award production contract for hardware on an undisclosed air-defence programme; a similar ~$36m award came in July 2026. The stock is -31.9% over three months."
+    "tr": "Kratos, adı açıklanmayan bir hava savunma sisteminin üretimi için ~70 milyon $'lık tek kaynaklı sözleşme aldı; ayrıca hipersonik programlar için ~200 milyon $ ek fonlama beklentisi duyurdu (tarihi doğrulanamadı). Temmuz'daki 36 milyon $'lık sözleşmenin ardından geliyor; tutar küçük ama savunma bütçesi ivmesini gösteriyor. Ana risk: hisse 3 ayda ~%31 düştü, sözleşmelerin gelir etkisi sınırlı.",
+    "en": "Kratos received a ~$70m single-award production contract for an undisclosed air-defence system and also announced ~$200m in anticipated hypersonic funding (date not verified). It follows a $36m award in July; small, but consistent with defence-budget momentum. Key risk: the stock is down ~31% in 3 months and these awards are modest for its revenue."
    },
    "precedent": {
-    "tr": "Yakın bir emsal doğrulayamadım. Cathie Wood'un alımına dair haber başlıkta var ama onu doğrulayamadım. Ana risk: sözleşme tutarları küçük, program adı gizli ve hisse yüksek değerlemeli.",
-    "en": "No close precedent verified. A headline mentions Cathie Wood buying, which I could not verify. Key risk: the awards are small, the programme is undisclosed and the valuation is high."
+    "tr": "Yakın, doğrulanmış bir emsal bulamadım; sözleşme tutarları şirket gelirine göre küçük.",
+    "en": "No close verified precedent; the awards are small relative to company revenue."
    },
    "sources": [
     {
-     "title": "The Defense Post – Kratos to build hardware for undisclosed air defense program in $70M deal",
+     "title": "Finviz – Kratos ~$70M air defense award",
+     "url": "https://finviz.com/news/432222/kratos-receives-approximate-70-million-air-defense-system-single-award-production-contract"
+    },
+    {
+     "title": "The Defense Post – Kratos air defense program",
      "url": "https://thedefensepost.com/2026/12/11/kratos-hardware-air-defense-program/"
+    }
+   ]
+  },
+  "ADEA": {
+   "date": "2026-12-16",
+   "text": {
+    "tr": "Adeia, Verizon ile çok yıllı IP lisansını yeniledi (Fios TV, geniş bant ve mobil dahil); Kasım'da Rogers ile anlaşma ve davaları çözdü, Charter ve TCL yenilemeleri de yapıldı. Yönetim uzun vadeli 600 milyon $ yıllık gelir hedefini yineliyor. Risk: lisans gelirleri tek tek müşterilere bağlı, yenilemeler fiyat baskısı getirebilir; hisse 3 ayda ~%29 düştü.",
+    "en": "Adeia renewed its multi-year IP licence with Verizon (Fios TV plus broadband and mobile); in November it signed Rogers and settled all litigation, and renewals with Charter and TCL followed. Management reiterates its long-term $600m annual revenue target. Risk: licensing revenue depends on a few customers and renewals can bring price pressure; the stock is down ~29% in 3 months."
+   },
+   "precedent": {
+    "tr": "Aynı yıl içinde Disney ve AMD ile de lisans anlaşmaları yapıldı; ancak sonrası hisse performansı doğrulanamadı.",
+    "en": "Adeia also signed licences with Disney and AMD, but subsequent stock performance could not be verified."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Adeia renews multi-year IP licence with Verizon",
+     "url": "https://finviz.com/news/434174/adeia-renews-multi-year-ip-license-agreement-with-verizon"
+    },
+    {
+     "title": "Morningstar – Adeia Q3 2026 results",
+     "url": "https://www.morningstar.com/news/globe-newswire/9867631/adeia-announces-third-quarter-2026-financial-results"
+    }
+   ]
+  },
+  "TOST": {
+   "date": "2026-12-17",
+   "text": {
+    "tr": "Toast, Vertex Hospitality Group ile ortaklığı genişletti: 33 ek restoran. Vertex 200'ü aşkın lokasyonda zaten 6.000'den fazla Toast cihazı kullanıyor. Finansal koşullar açıklanmadı; Toast ölçeğinde küçük bir kazanım. Risk: bağımsız teyit yok, rekabet (Square, Clover, Shift4) sürüyor.",
+    "en": "Toast expanded its partnership with Vertex Hospitality Group by 33 more locations; Vertex already runs 6,000+ Toast hardware units across 200+ US locations. No financial terms were disclosed; small at Toast's scale. Risk: no independent coverage and competition (Square, Clover, Shift4) continues."
+   },
+   "precedent": {
+    "tr": "Doğrulanmış yakın emsal bulamadım.",
+    "en": "No close verified precedent."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Vertex Hospitality turns up the heat with Toast",
+     "url": "https://finviz.com/news/434671/200-locations-and-counting-vertex-hospitality-turns-up-the-heat-with-toast"
+    },
+    {
+     "title": "Toast – Vertex Hospitality",
+     "url": "https://pos.toasttab.com/news/vertex-hospitality-turns-up-the-heat-with-toast"
+    }
+   ]
+  },
+  "SNDR": {
+   "date": "2026-12-17",
+   "text": {
+    "tr": "Schneider National, 4. çeyrek sonuçlarını 28 Ocak 2027'de açıklayacak (EPS beklentisi ~0,35 $). 3. çeyrekte düzeltilmiş faaliyet kârı %66 artışla 63,8 milyon $ oldu ve 1 Ocak 2027'den itibaren Norfolk Southern ile doğu intermodal ağı için ana demiryolu anlaşması başladı. Risk: 2026 EPS rehberliği 0,70-1,00 $ ile fikir birliğinin altındaydı; nakliye döngüsü zayıf.",
+    "en": "Schneider National reports Q4 results on Jan 28, 2027 (EPS estimate ~$0.35). In Q3 adjusted operating income rose 66% to $63.8m, and a primary rail agreement with Norfolk Southern for its eastern intermodal network starts Jan 1, 2027. Risk: 2026 EPS guidance of $0.70-1.00 sat below consensus; the freight cycle is weak."
+   },
+   "precedent": {
+    "tr": "Doğrulanmış yakın emsal bulamadım.",
+    "en": "No close verified precedent."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Schneider to report Q4 on Jan 28, 2027",
+     "url": "https://finviz.com/news/434930/schneider-national-inc-to-report-fourth-quarter-2026-earnings-on-january-28-2027"
+    },
+    {
+     "title": "Mitrade – Schneider National: 3 key takeaways",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-8-2298337-20261207"
+    }
+   ]
+  },
+  "EYE": {
+   "date": "2026-12-15",
+   "text": {
+    "tr": "National Vision, 15 Aralık'ta 'birleşik ticaret' stratejisini tanıttı ve 2026 rehberliğini yineledi; göz muayenelerinin ~yarısı artık online randevulu. 3. çeyrekte gelir %4,8 artışla 510,5 milyon $, net kâr 19,2 milyon $; yeni mağaza büyümesinin 2027'de planın bir yıl önünde hızlanması bekleniyor. Risk: marjlar ince, tüketici harcaması zayıflarsa baskı.",
+    "en": "National Vision unveiled its 'unified commerce' strategy on Dec 15 and reaffirmed 2026 guidance; about half of eye exams are now booked online. Q3 revenue rose 4.8% to $510.5m with net income of $19.2m; new-store growth is expected to accelerate in 2027, a year ahead of plan. Risk: thin margins and exposure to consumer spending."
+   },
+   "precedent": {
+    "tr": "Doğrulanmış yakın emsal bulamadım.",
+    "en": "No close verified precedent."
+   },
+   "sources": [
+    {
+     "title": "Finviz – National Vision unveils unified commerce vision",
+     "url": "https://finviz.com/news/433507/national-vision-unveils-unified-commerce-vision-to-set-a-new-standard-in-optical-retail"
+    },
+    {
+     "title": "Finviz – National Vision Q3 2026 results",
+     "url": "https://finviz.com/news/421414/national-vision-holdings-inc-reports-third-quarter-2026-financial-results"
+    }
+   ]
+  },
+  "HRMY": {
+   "date": "2026-12-18",
+   "text": {
+    "tr": "Harmony Biosciences'ın yeni CFO'su Adam Levy 18 Aralık'ta göreve başladı; EPX-100'ün Dravet sendromu 18 aylık uzatma verisi olumlu bulundu ve Faz 3 sonuçları 2027 ortasına kadar bekleniyor. Bir haber kaynağı Neurelis'in 585 milyon $ nakit karşılığında satın alınacağını bildiriyor (tarih doğrulanamadı). Risk: Wakix patent/jenerik baskısı ve Faz 3 başarısızlığı.",
+    "en": "Harmony Biosciences' new CFO Adam Levy started Dec 18; 18-month open-label extension data for EPX-100 in Dravet syndrome were described as meaningful and Phase 3 topline data are due by mid-2027. One report says Harmony will buy Neurelis for $585m in cash (date not verified). Risk: Wakix generic/patent pressure and Phase 3 failure."
+   },
+   "precedent": {
+    "tr": "Şirketin Şubat 2025'te IH için FDA'dan 'dosya reddi' alması ve hissenin düşmesi, klinik/regülasyon riskinin gerçekliğini gösteriyor.",
+    "en": "The Feb 2025 FDA refusal-to-file for IH and the share drop show clinical/regulatory risk is real."
+   },
+   "sources": [
+    {
+     "title": "Finviz – Harmony appoints Adam Levy as CFO",
+     "url": "https://finviz.com/news/429607/harmony-biosciences-appoints-adam-d-levy-as-chief-financial-officer"
+    },
+    {
+     "title": "RTTNews – Harmony to acquire Neurelis for $585M upfront",
+     "url": "https://www.rttnews.com/3723737/harmony-biosciences-to-acquire-neurelis-for-585-mln-upfront.aspx?type=bn"
+    },
+    {
+     "title": "Fierce Pharma – FDA refusal letter for Wakix",
+     "url": "https://www.fiercepharma.com/pharma/fda-disrupts-harmonys-expansion-dreams-excessive-sleepiness-drug-wakix-refusal-letter"
     }
    ]
   }
